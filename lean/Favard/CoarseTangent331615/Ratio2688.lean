@@ -1,0 +1,31 @@
+import Favard.CoarseTangent331615.Data
+import Favard.DualPower17AffineScalarCompute
+namespace Favard.CoarseTangent331615
+open DualRows DualPower17 PackedLanes
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+theorem ratio2688 : affineVertexRatioPacketCompute row nodes 128 344064 = true := by decide +kernel
+theorem ratio2689 : affineVertexRatioPacketCompute row nodes 128 344192 = true := by decide +kernel
+theorem ratio2690 : affineVertexRatioPacketCompute row nodes 128 344320 = true := by decide +kernel
+theorem ratio2691 : affineVertexRatioPacketCompute row nodes 128 344448 = true := by decide +kernel
+theorem ratio2692 : affineVertexRatioPacketCompute row nodes 128 344576 = true := by decide +kernel
+theorem ratio2693 : affineVertexRatioPacketCompute row nodes 128 344704 = true := by decide +kernel
+theorem ratio2694 : affineVertexRatioPacketCompute row nodes 128 344832 = true := by decide +kernel
+theorem ratio2695 : affineVertexRatioPacketCompute row nodes 128 344960 = true := by decide +kernel
+theorem ratio2696 : affineVertexRatioPacketCompute row nodes 128 345088 = true := by decide +kernel
+theorem ratio2697 : affineVertexRatioPacketCompute row nodes 128 345216 = true := by decide +kernel
+theorem ratio2698 : affineVertexRatioPacketCompute row nodes 128 345344 = true := by decide +kernel
+theorem ratio2699 : affineVertexRatioPacketCompute row nodes 128 345472 = true := by decide +kernel
+theorem ratio2700 : affineVertexRatioPacketCompute row nodes 128 345600 = true := by decide +kernel
+theorem ratio2701 : affineVertexRatioPacketCompute row nodes 128 345728 = true := by decide +kernel
+theorem ratio2702 : affineVertexRatioPacketCompute row nodes 128 345856 = true := by decide +kernel
+theorem ratio2703 : affineVertexRatioPacketCompute row nodes 128 345984 = true := by decide +kernel
+theorem ratio2704 : affineVertexRatioPacketCompute row nodes 128 346112 = true := by decide +kernel
+theorem ratio2705 : affineVertexRatioPacketCompute row nodes 128 346240 = true := by decide +kernel
+theorem ratio2706 : affineVertexRatioPacketCompute row nodes 128 346368 = true := by decide +kernel
+theorem ratio2707 : affineVertexRatioPacketCompute row nodes 128 346496 = true := by decide +kernel
+theorem ratio2708 : affineVertexRatioPacketCompute row nodes 128 346624 = true := by decide +kernel
+theorem ratio2709 : affineVertexRatioPacketCompute row nodes 128 346752 = true := by decide +kernel
+theorem ratio2710 : affineVertexRatioPacketCompute row nodes 128 346880 = true := by decide +kernel
+theorem ratio2711 : affineVertexRatioPacketCompute row nodes 128 347008 = true := by decide +kernel
+end Favard.CoarseTangent331615

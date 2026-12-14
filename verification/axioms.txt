@@ -1,0 +1,24 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'Favard.favard_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Favard.favard_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Favard.favard_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Favard.coefficient_eq_paper_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Favard.coefficient_decimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+      333.67 real         3.39 user        33.53 sys
+          3671031808  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1382497  page reclaims
+             1552832  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+              113676  voluntary context switches
+             1648230  involuntary context switches
+        214072868831  instructions retired
+        164493321404  cycles elapsed
+          1441164488  peak memory footprint

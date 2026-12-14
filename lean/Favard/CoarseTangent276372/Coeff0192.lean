@@ -1,0 +1,31 @@
+import Favard.CoarseTangent276372.Data
+import Favard.DualPower17ScalarCompute
+namespace Favard.CoarseTangent276372
+open DualRows DualPower17 PackedLanes
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+theorem coeff192 : scalarCoefficientPacketCompute row low high 128 24576 = true := by decide +kernel
+theorem coeff193 : scalarCoefficientPacketCompute row low high 128 24704 = true := by decide +kernel
+theorem coeff194 : scalarCoefficientPacketCompute row low high 128 24832 = true := by decide +kernel
+theorem coeff195 : scalarCoefficientPacketCompute row low high 128 24960 = true := by decide +kernel
+theorem coeff196 : scalarCoefficientPacketCompute row low high 128 25088 = true := by decide +kernel
+theorem coeff197 : scalarCoefficientPacketCompute row low high 128 25216 = true := by decide +kernel
+theorem coeff198 : scalarCoefficientPacketCompute row low high 128 25344 = true := by decide +kernel
+theorem coeff199 : scalarCoefficientPacketCompute row low high 128 25472 = true := by decide +kernel
+theorem coeff200 : scalarCoefficientPacketCompute row low high 128 25600 = true := by decide +kernel
+theorem coeff201 : scalarCoefficientPacketCompute row low high 128 25728 = true := by decide +kernel
+theorem coeff202 : scalarCoefficientPacketCompute row low high 128 25856 = true := by decide +kernel
+theorem coeff203 : scalarCoefficientPacketCompute row low high 128 25984 = true := by decide +kernel
+theorem coeff204 : scalarCoefficientPacketCompute row low high 128 26112 = true := by decide +kernel
+theorem coeff205 : scalarCoefficientPacketCompute row low high 128 26240 = true := by decide +kernel
+theorem coeff206 : scalarCoefficientPacketCompute row low high 128 26368 = true := by decide +kernel
+theorem coeff207 : scalarCoefficientPacketCompute row low high 128 26496 = true := by decide +kernel
+theorem coeff208 : scalarCoefficientPacketCompute row low high 128 26624 = true := by decide +kernel
+theorem coeff209 : scalarCoefficientPacketCompute row low high 128 26752 = true := by decide +kernel
+theorem coeff210 : scalarCoefficientPacketCompute row low high 128 26880 = true := by decide +kernel
+theorem coeff211 : scalarCoefficientPacketCompute row low high 128 27008 = true := by decide +kernel
+theorem coeff212 : scalarCoefficientPacketCompute row low high 128 27136 = true := by decide +kernel
+theorem coeff213 : scalarCoefficientPacketCompute row low high 128 27264 = true := by decide +kernel
+theorem coeff214 : scalarCoefficientPacketCompute row low high 128 27392 = true := by decide +kernel
+theorem coeff215 : scalarCoefficientPacketCompute row low high 128 27520 = true := by decide +kernel
+end Favard.CoarseTangent276372

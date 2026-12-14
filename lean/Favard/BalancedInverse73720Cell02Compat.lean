@@ -1,0 +1,34 @@
+import Favard.BalancedInverse73720DataCompat
+import Favard.BalancedEndpointInversePacked
+
+namespace Favard.BalancedEndpointInverse
+set_option maxRecDepth 32768
+set_option maxHeartbeats 0
+private theorem checkRange_append {t : ℕ → Bool} {l m n : ℕ}
+    (h₁ : checkRange t l m = true) (h₂ : checkRange t (l+m) n = true) :
+    checkRange t l (m+n) = true := by
+  apply List.all_eq_true.mpr
+  intro k hk
+  have hₖ := List.mem_range.mp hk
+  by_cases h : k < m
+  · exact checkRange_at h₁ (by omega) (by omega)
+  · exact checkRange_at h₂ (by omega) (by omega)
+private theorem cell73720_cell02_part0 :
+    checkRange (fun k => cellVecChunked cell73720 256 (256*(k:ℤ)) 265930 100000) 64 8 = true := by
+  decide +kernel
+private theorem cell73720_cell02_part1 :
+    checkRange (fun k => cellVecChunked cell73720 256 (256*(k:ℤ)) 265930 100000) 72 8 = true := by
+  decide +kernel
+private theorem cell73720_cell02_part2 :
+    checkRange (fun k => cellVecChunked cell73720 256 (256*(k:ℤ)) 265930 100000) 80 8 = true := by
+  decide +kernel
+private theorem cell73720_cell02_part3 :
+    checkRange (fun k => cellVecChunked cell73720 256 (256*(k:ℤ)) 265930 100000) 88 8 = true := by
+  decide +kernel
+theorem cell73720_cell02 :
+    checkRange (fun k => cellVecChunked cell73720 256 (256*(k:ℤ)) 265930 100000) 64 32 = true := by
+  exact checkRange_append (t := (fun k => cellVecChunked cell73720 256 (256*(k:ℤ)) 265930 100000)) (l := 64) (m := 8) (n := 24) cell73720_cell02_part0
+    (checkRange_append (t := (fun k => cellVecChunked cell73720 256 (256*(k:ℤ)) 265930 100000)) (l := 72) (m := 8) (n := 16) cell73720_cell02_part1
+      (checkRange_append (t := (fun k => cellVecChunked cell73720 256 (256*(k:ℤ)) 265930 100000)) (l := 80) (m := 8) (n := 8) cell73720_cell02_part2 cell73720_cell02_part3))
+#print axioms cell73720_cell02
+end Favard.BalancedEndpointInverse

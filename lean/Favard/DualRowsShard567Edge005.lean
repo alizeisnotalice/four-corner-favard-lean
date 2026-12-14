@@ -1,0 +1,40 @@
+import Favard.DualRowsShard567Data
+
+namespace Favard.DualRows
+set_option maxRecDepth 100000
+set_option maxHeartbeats 1000000000
+theorem row567Sharded_edge_0160 : packetShard (fun n e => edgeBoundVec row567Sharded row567Vertices n e) 368640 160 32 := by
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  trivial
+end Favard.DualRows

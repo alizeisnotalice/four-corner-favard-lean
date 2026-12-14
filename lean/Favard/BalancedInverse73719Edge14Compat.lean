@@ -1,0 +1,23 @@
+import Favard.BalancedInverse73719DataCompat
+import Favard.BalancedEndpointInversePacked
+import Favard.BalancedEndpointInverseRangeSplit
+
+namespace Favard.BalancedEndpointInverse
+set_option maxRecDepth 32768
+set_option maxHeartbeats 0
+private theorem cell73719_edge14_0 : checkRange (fun k => edgeVecUnit cell73719 256 (256*(k:ℤ))) 448 8 = true := by
+  decide +kernel
+private theorem cell73719_edge14_1 : checkRange (fun k => edgeVecUnit cell73719 256 (256*(k:ℤ))) 456 8 = true := by
+  decide +kernel
+private theorem cell73719_edge14_2 : checkRange (fun k => edgeVecUnit cell73719 256 (256*(k:ℤ))) 464 8 = true := by
+  decide +kernel
+private theorem cell73719_edge14_3 : checkRange (fun k => edgeVecUnit cell73719 256 (256*(k:ℤ))) 472 8 = true := by
+  decide +kernel
+
+theorem cell73719_edge14 : checkRange (fun k => edgeVecUnit cell73719 256 (256*(k:ℤ))) 448 32 = true :=
+  let test : ℕ → Bool := (fun k => edgeVecUnit cell73719 256 (256*(k:ℤ)))
+  checkRange_join (t:=test) (l:=448) (a:=16) (b:=16)
+    (checkRange_join (t:=test) (l:=448) (a:=8) (b:=8) cell73719_edge14_0 cell73719_edge14_1)
+    (checkRange_join (t:=test) (l:=464) (a:=8) (b:=8) cell73719_edge14_2 cell73719_edge14_3)
+#print axioms cell73719_edge14
+end Favard.BalancedEndpointInverse

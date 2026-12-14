@@ -1,0 +1,24 @@
+import Favard.DualRowsShard566Data
+
+namespace Favard.DualRows
+set_option maxRecDepth 100000
+set_option maxHeartbeats 1000000000
+theorem row566Sharded_cell_0016 : packetShard (fun n e => splitCellVec row566Sharded n e) 46080 16 16 := by
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  trivial
+end Favard.DualRows

@@ -1,0 +1,51 @@
+import Favard.DualRowsShard2007Positive000
+import Favard.DualRowsShard2007Positive001
+import Favard.DualRowsShard2007Positive002
+import Favard.DualRowsShard2007Positive003
+import Favard.DualRowsShard2007Positive004
+import Favard.DualRowsShard2007Positive005
+import Favard.DualRowsShard2007Positive006
+import Favard.DualRowsShard2007Vertex000
+import Favard.DualRowsShard2007Vertex001
+import Favard.DualRowsShard2007Vertex002
+import Favard.DualRowsShard2007Vertex003
+import Favard.DualRowsShard2007Vertex004
+import Favard.DualRowsShard2007Vertex005
+import Favard.DualRowsShard2007Vertex006
+import Favard.DualRowsShard2007Vertex007
+import Favard.DualRowsShard2007Vertex008
+import Favard.DualRowsShard2007Vertex009
+import Favard.DualRowsShard2007Vertex010
+import Favard.DualRowsShard2007Vertex011
+import Favard.DualRowsShard2007Vertex012
+import Favard.DualRowsShard2007Vertex013
+import Favard.DualRowsShard2007Vertex014
+import Favard.DualRowsShard2007Vertex015
+import Favard.DualRowsShard2007Vertex016
+import Favard.DualRowsShard2007Vertex017
+import Favard.DualRowsShard2007Vertex018
+import Favard.DualRowsShard2007Vertex019
+import Favard.DualRowsShard2007Vertex020
+import Favard.DualRowsShard2007Edge000
+import Favard.DualRowsShard2007Edge001
+import Favard.DualRowsShard2007Edge002
+import Favard.DualRowsShard2007Edge003
+import Favard.DualRowsShard2007Edge004
+import Favard.DualRowsShard2007Edge005
+import Favard.DualRowsShard2007Edge006
+import Favard.DualRowsShard2007Cell000
+import Favard.DualRowsShard2007Cell001
+import Favard.DualRowsShard2007Cell002
+import Favard.DualRowsShard2007Cell003
+import Favard.DualRowsShard2007Cell004
+
+namespace Favard.DualRows
+set_option maxRecDepth 100000
+theorem row2007Sharded_checked : Checked row2007Sharded := by
+  refine checked_packed_vertices_affine_split row2007Sharded row2007Vertices (by decide +kernel)
+    (by decide +kernel) (by decide +kernel) ?_ ?_ ?_ ?_
+  · exact (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (by trivial) row2007Sharded_positive_0000) row2007Sharded_positive_0096) row2007Sharded_positive_0192) row2007Sharded_positive_0288) row2007Sharded_positive_0384) row2007Sharded_positive_0480) row2007Sharded_positive_0576)
+  · exact (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (by trivial) row2007Sharded_vertex_0000) row2007Sharded_vertex_0016) row2007Sharded_vertex_0032) row2007Sharded_vertex_0048) row2007Sharded_vertex_0064) row2007Sharded_vertex_0080) row2007Sharded_vertex_0096) row2007Sharded_vertex_0112) row2007Sharded_vertex_0128) row2007Sharded_vertex_0144) row2007Sharded_vertex_0160) row2007Sharded_vertex_0176) row2007Sharded_vertex_0192) row2007Sharded_vertex_0208) row2007Sharded_vertex_0224) row2007Sharded_vertex_0240) row2007Sharded_vertex_0256) row2007Sharded_vertex_0272) row2007Sharded_vertex_0288) row2007Sharded_vertex_0304) row2007Sharded_vertex_0320)
+  · exact (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (by trivial) row2007Sharded_edge_0000) row2007Sharded_edge_0048) row2007Sharded_edge_0096) row2007Sharded_edge_0144) row2007Sharded_edge_0192) row2007Sharded_edge_0240) row2007Sharded_edge_0288)
+  · exact (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (by trivial) row2007Sharded_cell_0000) row2007Sharded_cell_0016) row2007Sharded_cell_0032) row2007Sharded_cell_0048) row2007Sharded_cell_0064)
+end Favard.DualRows

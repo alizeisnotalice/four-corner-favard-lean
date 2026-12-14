@@ -1,0 +1,31 @@
+import Favard.CoarseTangent331614.Data
+import Favard.DualPower17ScalarCompute
+namespace Favard.CoarseTangent331614
+open DualRows DualPower17 PackedLanes
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+theorem cell0 : tangentCellPacketOK row low high bound 128 0 = true := by decide +kernel
+theorem cell1 : tangentCellPacketOK row low high bound 128 128 = true := by decide +kernel
+theorem cell2 : tangentCellPacketOK row low high bound 128 256 = true := by decide +kernel
+theorem cell3 : tangentCellPacketOK row low high bound 128 384 = true := by decide +kernel
+theorem cell4 : tangentCellPacketOK row low high bound 128 512 = true := by decide +kernel
+theorem cell5 : tangentCellPacketOK row low high bound 128 640 = true := by decide +kernel
+theorem cell6 : tangentCellPacketOK row low high bound 128 768 = true := by decide +kernel
+theorem cell7 : tangentCellPacketOK row low high bound 128 896 = true := by decide +kernel
+theorem cell8 : tangentCellPacketOK row low high bound 128 1024 = true := by decide +kernel
+theorem cell9 : tangentCellPacketOK row low high bound 128 1152 = true := by decide +kernel
+theorem cell10 : tangentCellPacketOK row low high bound 128 1280 = true := by decide +kernel
+theorem cell11 : tangentCellPacketOK row low high bound 128 1408 = true := by decide +kernel
+theorem cell12 : tangentCellPacketOK row low high bound 128 1536 = true := by decide +kernel
+theorem cell13 : tangentCellPacketOK row low high bound 128 1664 = true := by decide +kernel
+theorem cell14 : tangentCellPacketOK row low high bound 128 1792 = true := by decide +kernel
+theorem cell15 : tangentCellPacketOK row low high bound 128 1920 = true := by decide +kernel
+theorem cell16 : tangentCellPacketOK row low high bound 128 2048 = true := by decide +kernel
+theorem cell17 : tangentCellPacketOK row low high bound 128 2176 = true := by decide +kernel
+theorem cell18 : tangentCellPacketOK row low high bound 128 2304 = true := by decide +kernel
+theorem cell19 : tangentCellPacketOK row low high bound 128 2432 = true := by decide +kernel
+theorem cell20 : tangentCellPacketOK row low high bound 128 2560 = true := by decide +kernel
+theorem cell21 : tangentCellPacketOK row low high bound 128 2688 = true := by decide +kernel
+theorem cell22 : tangentCellPacketOK row low high bound 128 2816 = true := by decide +kernel
+theorem cell23 : tangentCellPacketOK row low high bound 128 2944 = true := by decide +kernel
+end Favard.CoarseTangent331614

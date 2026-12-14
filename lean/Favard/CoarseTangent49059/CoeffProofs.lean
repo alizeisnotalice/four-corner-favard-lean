@@ -1,0 +1,1066 @@
+import Favard.DualPower17ScalarPacket
+import Favard.DualPower17PackedAdapter
+import Favard.CoarseTangent49059.Coeff0000
+import Favard.CoarseTangent49059.Coeff0032
+import Favard.CoarseTangent49059.Coeff0064
+import Favard.CoarseTangent49059.Coeff0096
+import Favard.CoarseTangent49059.Coeff0128
+import Favard.CoarseTangent49059.Coeff0160
+import Favard.CoarseTangent49059.Coeff0192
+import Favard.CoarseTangent49059.Coeff0224
+import Favard.CoarseTangent49059.Coeff0256
+import Favard.CoarseTangent49059.Coeff0288
+import Favard.CoarseTangent49059.Coeff0320
+import Favard.CoarseTangent49059.Coeff0352
+import Favard.CoarseTangent49059.Coeff0384
+import Favard.CoarseTangent49059.Coeff0416
+import Favard.CoarseTangent49059.Coeff0448
+import Favard.CoarseTangent49059.Coeff0480
+import Favard.CoarseTangent49059.Coeff0512
+import Favard.CoarseTangent49059.Coeff0544
+import Favard.CoarseTangent49059.Coeff0576
+import Favard.CoarseTangent49059.Coeff0608
+import Favard.CoarseTangent49059.Coeff0640
+import Favard.CoarseTangent49059.Coeff0672
+import Favard.CoarseTangent49059.Coeff0704
+import Favard.CoarseTangent49059.Coeff0736
+import Favard.CoarseTangent49059.Coeff0768
+import Favard.CoarseTangent49059.Coeff0800
+import Favard.CoarseTangent49059.Coeff0832
+import Favard.CoarseTangent49059.Coeff0864
+import Favard.CoarseTangent49059.Coeff0896
+import Favard.CoarseTangent49059.Coeff0928
+import Favard.CoarseTangent49059.Coeff0960
+import Favard.CoarseTangent49059.Coeff0992
+noncomputable section
+namespace Favard.CoarseTangent49059
+open DualRows DualPower17 PackedLanes Set MeasureTheory
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+theorem coeffAll : PacketProofs (fun k => scalarCoefficientPacketOK row low high 128 (128*k) = true) 1024 := by
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1023⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1022⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1021⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1020⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1019⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1018⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1017⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1016⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1015⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1014⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1013⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1012⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1011⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1010⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1009⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1008⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1007⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1006⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1005⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1004⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1003⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1002⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1001⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff1000⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff999⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff998⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff997⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff996⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff995⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff994⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff993⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff992⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff991⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff990⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff989⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff988⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff987⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff986⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff985⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff984⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff983⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff982⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff981⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff980⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff979⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff978⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff977⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff976⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff975⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff974⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff973⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff972⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff971⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff970⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff969⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff968⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff967⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff966⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff965⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff964⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff963⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff962⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff961⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff960⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff959⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff958⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff957⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff956⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff955⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff954⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff953⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff952⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff951⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff950⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff949⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff948⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff947⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff946⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff945⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff944⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff943⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff942⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff941⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff940⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff939⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff938⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff937⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff936⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff935⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff934⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff933⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff932⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff931⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff930⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff929⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff928⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff927⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff926⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff925⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff924⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff923⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff922⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff921⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff920⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff919⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff918⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff917⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff916⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff915⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff914⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff913⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff912⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff911⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff910⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff909⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff908⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff907⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff906⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff905⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff904⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff903⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff902⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff901⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff900⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff899⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff898⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff897⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff896⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff895⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff894⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff893⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff892⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff891⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff890⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff889⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff888⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff887⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff886⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff885⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff884⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff883⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff882⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff881⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff880⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff879⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff878⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff877⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff876⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff875⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff874⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff873⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff872⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff871⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff870⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff869⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff868⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff867⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff866⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff865⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff864⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff863⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff862⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff861⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff860⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff859⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff858⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff857⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff856⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff855⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff854⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff853⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff852⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff851⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff850⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff849⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff848⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff847⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff846⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff845⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff844⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff843⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff842⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff841⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff840⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff839⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff838⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff837⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff836⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff835⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff834⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff833⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff832⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff831⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff830⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff829⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff828⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff827⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff826⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff825⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff824⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff823⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff822⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff821⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff820⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff819⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff818⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff817⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff816⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff815⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff814⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff813⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff812⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff811⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff810⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff809⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff808⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff807⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff806⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff805⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff804⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff803⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff802⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff801⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff800⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff799⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff798⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff797⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff796⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff795⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff794⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff793⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff792⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff791⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff790⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff789⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff788⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff787⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff786⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff785⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff784⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff783⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff782⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff781⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff780⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff779⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff778⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff777⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff776⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff775⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff774⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff773⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff772⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff771⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff770⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff769⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff768⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff767⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff766⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff765⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff764⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff763⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff762⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff761⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff760⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff759⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff758⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff757⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff756⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff755⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff754⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff753⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff752⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff751⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff750⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff749⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff748⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff747⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff746⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff745⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff744⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff743⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff742⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff741⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff740⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff739⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff738⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff737⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff736⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff735⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff734⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff733⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff732⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff731⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff730⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff729⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff728⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff727⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff726⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff725⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff724⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff723⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff722⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff721⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff720⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff719⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff718⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff717⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff716⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff715⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff714⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff713⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff712⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff711⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff710⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff709⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff708⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff707⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff706⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff705⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff704⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff703⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff702⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff701⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff700⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff699⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff698⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff697⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff696⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff695⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff694⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff693⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff692⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff691⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff690⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff689⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff688⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff687⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff686⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff685⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff684⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff683⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff682⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff681⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff680⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff679⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff678⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff677⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff676⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff675⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff674⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff673⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff672⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff671⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff670⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff669⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff668⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff667⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff666⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff665⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff664⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff663⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff662⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff661⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff660⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff659⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff658⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff657⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff656⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff655⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff654⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff653⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff652⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff651⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff650⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff649⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff648⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff647⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff646⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff645⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff644⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff643⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff642⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff641⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff640⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff639⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff638⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff637⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff636⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff635⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff634⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff633⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff632⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff631⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff630⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff629⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff628⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff627⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff626⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff625⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff624⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff623⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff622⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff621⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff620⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff619⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff618⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff617⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff616⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff615⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff614⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff613⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff612⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff611⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff610⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff609⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff608⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff607⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff606⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff605⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff604⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff603⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff602⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff601⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff600⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff599⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff598⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff597⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff596⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff595⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff594⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff593⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff592⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff591⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff590⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff589⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff588⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff587⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff586⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff585⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff584⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff583⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff582⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff581⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff580⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff579⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff578⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff577⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff576⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff575⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff574⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff573⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff572⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff571⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff570⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff569⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff568⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff567⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff566⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff565⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff564⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff563⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff562⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff561⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff560⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff559⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff558⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff557⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff556⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff555⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff554⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff553⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff552⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff551⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff550⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff549⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff548⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff547⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff546⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff545⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff544⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff543⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff542⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff541⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff540⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff539⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff538⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff537⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff536⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff535⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff534⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff533⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff532⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff531⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff530⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff529⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff528⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff527⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff526⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff525⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff524⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff523⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff522⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff521⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff520⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff519⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff518⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff517⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff516⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff515⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff514⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff513⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff512⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff511⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff510⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff509⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff508⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff507⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff506⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff505⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff504⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff503⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff502⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff501⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff500⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff499⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff498⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff497⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff496⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff495⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff494⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff493⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff492⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff491⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff490⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff489⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff488⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff487⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff486⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff485⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff484⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff483⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff482⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff481⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff480⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff479⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff478⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff477⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff476⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff475⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff474⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff473⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff472⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff471⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff470⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff469⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff468⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff467⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff466⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff465⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff464⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff463⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff462⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff461⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff460⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff459⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff458⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff457⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff456⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff455⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff454⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff453⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff452⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff451⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff450⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff449⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff448⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff447⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff446⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff445⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff444⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff443⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff442⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff441⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff440⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff439⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff438⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff437⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff436⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff435⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff434⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff433⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff432⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff431⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff430⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff429⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff428⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff427⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff426⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff425⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff424⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff423⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff422⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff421⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff420⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff419⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff418⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff417⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff416⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff415⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff414⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff413⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff412⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff411⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff410⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff409⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff408⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff407⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff406⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff405⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff404⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff403⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff402⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff401⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff400⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff399⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff398⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff397⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff396⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff395⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff394⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff393⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff392⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff391⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff390⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff389⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff388⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff387⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff386⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff385⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff384⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff383⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff382⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff381⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff380⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff379⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff378⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff377⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff376⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff375⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff374⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff373⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff372⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff371⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff370⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff369⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff368⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff367⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff366⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff365⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff364⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff363⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff362⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff361⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff360⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff359⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff358⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff357⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff356⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff355⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff354⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff353⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff352⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff351⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff350⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff349⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff348⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff347⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff346⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff345⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff344⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff343⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff342⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff341⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff340⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff339⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff338⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff337⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff336⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff335⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff334⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff333⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff332⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff331⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff330⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff329⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff328⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff327⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff326⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff325⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff324⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff323⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff322⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff321⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff320⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff319⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff318⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff317⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff316⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff315⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff314⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff313⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff312⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff311⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff310⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff309⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff308⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff307⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff306⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff305⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff304⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff303⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff302⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff301⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff300⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff299⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff298⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff297⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff296⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff295⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff294⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff293⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff292⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff291⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff290⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff289⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff288⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff287⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff286⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff285⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff284⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff283⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff282⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff281⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff280⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff279⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff278⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff277⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff276⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff275⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff274⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff273⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff272⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff271⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff270⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff269⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff268⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff267⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff266⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff265⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff264⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff263⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff262⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff261⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff260⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff259⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff258⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff257⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff256⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff255⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff254⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff253⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff252⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff251⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff250⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff249⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff248⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff247⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff246⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff245⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff244⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff243⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff242⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff241⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff240⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff239⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff238⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff237⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff236⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff235⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff234⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff233⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff232⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff231⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff230⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff229⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff228⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff227⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff226⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff225⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff224⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff223⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff222⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff221⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff220⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff219⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff218⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff217⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff216⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff215⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff214⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff213⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff212⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff211⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff210⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff209⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff208⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff207⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff206⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff205⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff204⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff203⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff202⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff201⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff200⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff199⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff198⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff197⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff196⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff195⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff194⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff193⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff192⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff191⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff190⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff189⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff188⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff187⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff186⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff185⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff184⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff183⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff182⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff181⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff180⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff179⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff178⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff177⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff176⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff175⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff174⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff173⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff172⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff171⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff170⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff169⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff168⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff167⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff166⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff165⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff164⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff163⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff162⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff161⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff160⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff159⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff158⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff157⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff156⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff155⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff154⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff153⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff152⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff151⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff150⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff149⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff148⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff147⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff146⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff145⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff144⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff143⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff142⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff141⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff140⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff139⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff138⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff137⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff136⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff135⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff134⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff133⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff132⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff131⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff130⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff129⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff128⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff127⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff126⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff125⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff124⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff123⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff122⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff121⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff120⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff119⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff118⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff117⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff116⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff115⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff114⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff113⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff112⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff111⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff110⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff109⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff108⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff107⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff106⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff105⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff104⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff103⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff102⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff101⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff100⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff99⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff98⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff97⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff96⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff95⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff94⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff93⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff92⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff91⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff90⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff89⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff88⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff87⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff86⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff85⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff84⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff83⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff82⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff81⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff80⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff79⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff78⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff77⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff76⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff75⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff74⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff73⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff72⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff71⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff70⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff69⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff68⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff67⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff66⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff65⟩
+  refine ⟨?_, scalarCoefficientPacket_of_packed (by decide) coeff64⟩
+  refine ⟨?_, coeff63⟩
+  refine ⟨?_, coeff62⟩
+  refine ⟨?_, coeff61⟩
+  refine ⟨?_, coeff60⟩
+  refine ⟨?_, coeff59⟩
+  refine ⟨?_, coeff58⟩
+  refine ⟨?_, coeff57⟩
+  refine ⟨?_, coeff56⟩
+  refine ⟨?_, coeff55⟩
+  refine ⟨?_, coeff54⟩
+  refine ⟨?_, coeff53⟩
+  refine ⟨?_, coeff52⟩
+  refine ⟨?_, coeff51⟩
+  refine ⟨?_, coeff50⟩
+  refine ⟨?_, coeff49⟩
+  refine ⟨?_, coeff48⟩
+  refine ⟨?_, coeff47⟩
+  refine ⟨?_, coeff46⟩
+  refine ⟨?_, coeff45⟩
+  refine ⟨?_, coeff44⟩
+  refine ⟨?_, coeff43⟩
+  refine ⟨?_, coeff42⟩
+  refine ⟨?_, coeff41⟩
+  refine ⟨?_, coeff40⟩
+  refine ⟨?_, coeff39⟩
+  refine ⟨?_, coeff38⟩
+  refine ⟨?_, coeff37⟩
+  refine ⟨?_, coeff36⟩
+  refine ⟨?_, coeff35⟩
+  refine ⟨?_, coeff34⟩
+  refine ⟨?_, coeff33⟩
+  refine ⟨?_, coeff32⟩
+  refine ⟨?_, coeff31⟩
+  refine ⟨?_, coeff30⟩
+  refine ⟨?_, coeff29⟩
+  refine ⟨?_, coeff28⟩
+  refine ⟨?_, coeff27⟩
+  refine ⟨?_, coeff26⟩
+  refine ⟨?_, coeff25⟩
+  refine ⟨?_, coeff24⟩
+  refine ⟨?_, coeff23⟩
+  refine ⟨?_, coeff22⟩
+  refine ⟨?_, coeff21⟩
+  refine ⟨?_, coeff20⟩
+  refine ⟨?_, coeff19⟩
+  refine ⟨?_, coeff18⟩
+  refine ⟨?_, coeff17⟩
+  refine ⟨?_, coeff16⟩
+  refine ⟨?_, coeff15⟩
+  refine ⟨?_, coeff14⟩
+  refine ⟨?_, coeff13⟩
+  refine ⟨?_, coeff12⟩
+  refine ⟨?_, coeff11⟩
+  refine ⟨?_, coeff10⟩
+  refine ⟨?_, coeff9⟩
+  refine ⟨?_, coeff8⟩
+  refine ⟨?_, coeff7⟩
+  refine ⟨?_, coeff6⟩
+  refine ⟨?_, coeff5⟩
+  refine ⟨?_, coeff4⟩
+  refine ⟨?_, coeff3⟩
+  refine ⟨?_, coeff2⟩
+  refine ⟨?_, coeff1⟩
+  refine ⟨?_, coeff0⟩
+  trivial
+end Favard.CoarseTangent49059

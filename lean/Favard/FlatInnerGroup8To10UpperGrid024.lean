@@ -1,0 +1,12 @@
+import Favard.FlatInnerGroup8To10Upper
+import Favard.BalancedFlatPackedKernel
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+namespace Favard.BalancedRows.FlatInnerGroup8To10Upper
+open FlatLanes
+
+theorem window46595 : fastPackedCompare row word 46595 512 true = true ∧ fastPackedPositive row word 46595 512 true = true := ⟨by decide +kernel, by decide +kernel⟩
+theorem window47107 : fastPackedCompare row word 47107 512 true = true ∧ fastPackedPositive row word 47107 512 true = true := ⟨by decide +kernel, by decide +kernel⟩
+theorem window47619 : fastPackedCompare row word 47619 512 true = true ∧ fastPackedPositive row word 47619 512 true = true := ⟨by decide +kernel, by decide +kernel⟩
+theorem window48131 : fastPackedCompare row word 48131 512 true = true ∧ fastPackedPositive row word 48131 512 true = true := ⟨by decide +kernel, by decide +kernel⟩
+end Favard.BalancedRows.FlatInnerGroup8To10Upper

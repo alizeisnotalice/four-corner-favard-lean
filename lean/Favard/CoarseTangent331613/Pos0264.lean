@@ -1,0 +1,30 @@
+import Favard.CoarseTangent331613.Data
+namespace Favard.CoarseTangent331613
+open DualRows
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+theorem pos264 : checkRange (posTest row) 33792 128 = true := by decide +kernel
+theorem pos265 : checkRange (posTest row) 33920 128 = true := by decide +kernel
+theorem pos266 : checkRange (posTest row) 34048 128 = true := by decide +kernel
+theorem pos267 : checkRange (posTest row) 34176 128 = true := by decide +kernel
+theorem pos268 : checkRange (posTest row) 34304 128 = true := by decide +kernel
+theorem pos269 : checkRange (posTest row) 34432 128 = true := by decide +kernel
+theorem pos270 : checkRange (posTest row) 34560 128 = true := by decide +kernel
+theorem pos271 : checkRange (posTest row) 34688 128 = true := by decide +kernel
+theorem pos272 : checkRange (posTest row) 34816 128 = true := by decide +kernel
+theorem pos273 : checkRange (posTest row) 34944 128 = true := by decide +kernel
+theorem pos274 : checkRange (posTest row) 35072 128 = true := by decide +kernel
+theorem pos275 : checkRange (posTest row) 35200 128 = true := by decide +kernel
+theorem pos276 : checkRange (posTest row) 35328 128 = true := by decide +kernel
+theorem pos277 : checkRange (posTest row) 35456 128 = true := by decide +kernel
+theorem pos278 : checkRange (posTest row) 35584 128 = true := by decide +kernel
+theorem pos279 : checkRange (posTest row) 35712 128 = true := by decide +kernel
+theorem pos280 : checkRange (posTest row) 35840 128 = true := by decide +kernel
+theorem pos281 : checkRange (posTest row) 35968 128 = true := by decide +kernel
+theorem pos282 : checkRange (posTest row) 36096 128 = true := by decide +kernel
+theorem pos283 : checkRange (posTest row) 36224 128 = true := by decide +kernel
+theorem pos284 : checkRange (posTest row) 36352 128 = true := by decide +kernel
+theorem pos285 : checkRange (posTest row) 36480 128 = true := by decide +kernel
+theorem pos286 : checkRange (posTest row) 36608 128 = true := by decide +kernel
+theorem pos287 : checkRange (posTest row) 36736 128 = true := by decide +kernel
+end Favard.CoarseTangent331613

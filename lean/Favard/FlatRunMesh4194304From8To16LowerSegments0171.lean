@@ -1,0 +1,517 @@
+import Favard.FlatRunMesh4194304From8To16Lower
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+namespace Favard.BalancedRows.FlatRunMesh4194304From8To16Lower
+open RunChecks
+private theorem piece3602432 : CheckedRange (lowerCellOK row v) 3602432 2 :=
+  lowerSegment_checked row profile 3602432 2 (by decide +kernel)
+private theorem piece3602434 : CheckedRange (lowerCellOK row v) 3602434 4 :=
+  lowerSegment_checked row profile 3602434 4 (by decide +kernel)
+private theorem piece3602438 : CheckedRange (lowerCellOK row v) 3602438 2 :=
+  lowerSegment_checked row profile 3602438 2 (by decide +kernel)
+private theorem piece3602440 : CheckedRange (lowerCellOK row v) 3602440 16 :=
+  lowerSegment_checked row profile 3602440 16 (by decide +kernel)
+private theorem piece3602456 : CheckedRange (lowerCellOK row v) 3602456 2 :=
+  lowerSegment_checked row profile 3602456 2 (by decide +kernel)
+private theorem piece3602458 : CheckedRange (lowerCellOK row v) 3602458 4 :=
+  lowerSegment_checked row profile 3602458 4 (by decide +kernel)
+private theorem piece3602462 : CheckedRange (lowerCellOK row v) 3602462 2 :=
+  lowerSegment_checked row profile 3602462 2 (by decide +kernel)
+private theorem piece3602464 : CheckedRange (lowerCellOK row v) 3602464 64 :=
+  lowerSegment_checked row profile 3602464 64 (by decide +kernel)
+private theorem piece3602528 : CheckedRange (lowerCellOK row v) 3602528 2 :=
+  lowerSegment_checked row profile 3602528 2 (by decide +kernel)
+private theorem piece3602530 : CheckedRange (lowerCellOK row v) 3602530 4 :=
+  lowerSegment_checked row profile 3602530 4 (by decide +kernel)
+private theorem piece3602534 : CheckedRange (lowerCellOK row v) 3602534 2 :=
+  lowerSegment_checked row profile 3602534 2 (by decide +kernel)
+private theorem piece3602536 : CheckedRange (lowerCellOK row v) 3602536 16 :=
+  lowerSegment_checked row profile 3602536 16 (by decide +kernel)
+private theorem piece3602552 : CheckedRange (lowerCellOK row v) 3602552 2 :=
+  lowerSegment_checked row profile 3602552 2 (by decide +kernel)
+private theorem piece3602554 : CheckedRange (lowerCellOK row v) 3602554 4 :=
+  lowerSegment_checked row profile 3602554 4 (by decide +kernel)
+private theorem piece3602558 : CheckedRange (lowerCellOK row v) 3602558 2 :=
+  lowerSegment_checked row profile 3602558 2 (by decide +kernel)
+private theorem piece3602560 : CheckedRange (lowerCellOK row v) 3602560 256 :=
+  lowerSegment_checked row profile 3602560 256 (by decide +kernel)
+private theorem piece3602816 : CheckedRange (lowerCellOK row v) 3602816 2 :=
+  lowerSegment_checked row profile 3602816 2 (by decide +kernel)
+private theorem piece3602818 : CheckedRange (lowerCellOK row v) 3602818 4 :=
+  lowerSegment_checked row profile 3602818 4 (by decide +kernel)
+private theorem piece3602822 : CheckedRange (lowerCellOK row v) 3602822 2 :=
+  lowerSegment_checked row profile 3602822 2 (by decide +kernel)
+private theorem piece3602824 : CheckedRange (lowerCellOK row v) 3602824 16 :=
+  lowerSegment_checked row profile 3602824 16 (by decide +kernel)
+private theorem piece3602840 : CheckedRange (lowerCellOK row v) 3602840 2 :=
+  lowerSegment_checked row profile 3602840 2 (by decide +kernel)
+private theorem piece3602842 : CheckedRange (lowerCellOK row v) 3602842 4 :=
+  lowerSegment_checked row profile 3602842 4 (by decide +kernel)
+private theorem piece3602846 : CheckedRange (lowerCellOK row v) 3602846 2 :=
+  lowerSegment_checked row profile 3602846 2 (by decide +kernel)
+private theorem piece3602848 : CheckedRange (lowerCellOK row v) 3602848 64 :=
+  lowerSegment_checked row profile 3602848 64 (by decide +kernel)
+private theorem piece3602912 : CheckedRange (lowerCellOK row v) 3602912 2 :=
+  lowerSegment_checked row profile 3602912 2 (by decide +kernel)
+private theorem piece3602914 : CheckedRange (lowerCellOK row v) 3602914 4 :=
+  lowerSegment_checked row profile 3602914 4 (by decide +kernel)
+private theorem piece3602918 : CheckedRange (lowerCellOK row v) 3602918 2 :=
+  lowerSegment_checked row profile 3602918 2 (by decide +kernel)
+private theorem piece3602920 : CheckedRange (lowerCellOK row v) 3602920 16 :=
+  lowerSegment_checked row profile 3602920 16 (by decide +kernel)
+private theorem piece3602936 : CheckedRange (lowerCellOK row v) 3602936 2 :=
+  lowerSegment_checked row profile 3602936 2 (by decide +kernel)
+private theorem piece3602938 : CheckedRange (lowerCellOK row v) 3602938 4 :=
+  lowerSegment_checked row profile 3602938 4 (by decide +kernel)
+private theorem piece3602942 : CheckedRange (lowerCellOK row v) 3602942 2 :=
+  lowerSegment_checked row profile 3602942 2 (by decide +kernel)
+private theorem piece3602944 : CheckedRange (lowerCellOK row v) 3602944 1024 :=
+  lowerSegment_checked row profile 3602944 1024 (by decide +kernel)
+private theorem piece3603968 : CheckedRange (lowerCellOK row v) 3603968 2 :=
+  lowerSegment_checked row profile 3603968 2 (by decide +kernel)
+private theorem piece3603970 : CheckedRange (lowerCellOK row v) 3603970 4 :=
+  lowerSegment_checked row profile 3603970 4 (by decide +kernel)
+private theorem piece3603974 : CheckedRange (lowerCellOK row v) 3603974 2 :=
+  lowerSegment_checked row profile 3603974 2 (by decide +kernel)
+private theorem piece3603976 : CheckedRange (lowerCellOK row v) 3603976 16 :=
+  lowerSegment_checked row profile 3603976 16 (by decide +kernel)
+private theorem piece3603992 : CheckedRange (lowerCellOK row v) 3603992 2 :=
+  lowerSegment_checked row profile 3603992 2 (by decide +kernel)
+private theorem piece3603994 : CheckedRange (lowerCellOK row v) 3603994 4 :=
+  lowerSegment_checked row profile 3603994 4 (by decide +kernel)
+private theorem piece3603998 : CheckedRange (lowerCellOK row v) 3603998 2 :=
+  lowerSegment_checked row profile 3603998 2 (by decide +kernel)
+private theorem piece3604000 : CheckedRange (lowerCellOK row v) 3604000 64 :=
+  lowerSegment_checked row profile 3604000 64 (by decide +kernel)
+private theorem piece3604064 : CheckedRange (lowerCellOK row v) 3604064 2 :=
+  lowerSegment_checked row profile 3604064 2 (by decide +kernel)
+private theorem piece3604066 : CheckedRange (lowerCellOK row v) 3604066 4 :=
+  lowerSegment_checked row profile 3604066 4 (by decide +kernel)
+private theorem piece3604070 : CheckedRange (lowerCellOK row v) 3604070 2 :=
+  lowerSegment_checked row profile 3604070 2 (by decide +kernel)
+private theorem piece3604072 : CheckedRange (lowerCellOK row v) 3604072 16 :=
+  lowerSegment_checked row profile 3604072 16 (by decide +kernel)
+private theorem piece3604088 : CheckedRange (lowerCellOK row v) 3604088 2 :=
+  lowerSegment_checked row profile 3604088 2 (by decide +kernel)
+private theorem piece3604090 : CheckedRange (lowerCellOK row v) 3604090 4 :=
+  lowerSegment_checked row profile 3604090 4 (by decide +kernel)
+private theorem piece3604094 : CheckedRange (lowerCellOK row v) 3604094 2 :=
+  lowerSegment_checked row profile 3604094 2 (by decide +kernel)
+private theorem piece3604096 : CheckedRange (lowerCellOK row v) 3604096 256 :=
+  lowerSegment_checked row profile 3604096 256 (by decide +kernel)
+private theorem piece3604352 : CheckedRange (lowerCellOK row v) 3604352 2 :=
+  lowerSegment_checked row profile 3604352 2 (by decide +kernel)
+private theorem piece3604354 : CheckedRange (lowerCellOK row v) 3604354 4 :=
+  lowerSegment_checked row profile 3604354 4 (by decide +kernel)
+private theorem piece3604358 : CheckedRange (lowerCellOK row v) 3604358 2 :=
+  lowerSegment_checked row profile 3604358 2 (by decide +kernel)
+private theorem piece3604360 : CheckedRange (lowerCellOK row v) 3604360 16 :=
+  lowerSegment_checked row profile 3604360 16 (by decide +kernel)
+private theorem piece3604376 : CheckedRange (lowerCellOK row v) 3604376 2 :=
+  lowerSegment_checked row profile 3604376 2 (by decide +kernel)
+private theorem piece3604378 : CheckedRange (lowerCellOK row v) 3604378 4 :=
+  lowerSegment_checked row profile 3604378 4 (by decide +kernel)
+private theorem piece3604382 : CheckedRange (lowerCellOK row v) 3604382 2 :=
+  lowerSegment_checked row profile 3604382 2 (by decide +kernel)
+private theorem piece3604384 : CheckedRange (lowerCellOK row v) 3604384 64 :=
+  lowerSegment_checked row profile 3604384 64 (by decide +kernel)
+private theorem piece3604448 : CheckedRange (lowerCellOK row v) 3604448 2 :=
+  lowerSegment_checked row profile 3604448 2 (by decide +kernel)
+private theorem piece3604450 : CheckedRange (lowerCellOK row v) 3604450 4 :=
+  lowerSegment_checked row profile 3604450 4 (by decide +kernel)
+private theorem piece3604454 : CheckedRange (lowerCellOK row v) 3604454 2 :=
+  lowerSegment_checked row profile 3604454 2 (by decide +kernel)
+private theorem piece3604456 : CheckedRange (lowerCellOK row v) 3604456 16 :=
+  lowerSegment_checked row profile 3604456 16 (by decide +kernel)
+private theorem piece3604472 : CheckedRange (lowerCellOK row v) 3604472 2 :=
+  lowerSegment_checked row profile 3604472 2 (by decide +kernel)
+private theorem piece3604474 : CheckedRange (lowerCellOK row v) 3604474 4 :=
+  lowerSegment_checked row profile 3604474 4 (by decide +kernel)
+private theorem piece3604478 : CheckedRange (lowerCellOK row v) 3604478 2 :=
+  lowerSegment_checked row profile 3604478 2 (by decide +kernel)
+private theorem piece3604480 : CheckedRange (lowerCellOK row v) 3604480 18304 :=
+  lowerSegment_checked row profile 3604480 18304 (by decide +kernel)
+private theorem piece3622784 : CheckedRange (lowerCellOK row v) 3622784 2 :=
+  lowerSegment_checked row profile 3622784 2 (by decide +kernel)
+private theorem piece3622786 : CheckedRange (lowerCellOK row v) 3622786 4 :=
+  lowerSegment_checked row profile 3622786 4 (by decide +kernel)
+private theorem piece3622790 : CheckedRange (lowerCellOK row v) 3622790 2 :=
+  lowerSegment_checked row profile 3622790 2 (by decide +kernel)
+private theorem piece3622792 : CheckedRange (lowerCellOK row v) 3622792 16 :=
+  lowerSegment_checked row profile 3622792 16 (by decide +kernel)
+private theorem piece3622808 : CheckedRange (lowerCellOK row v) 3622808 2 :=
+  lowerSegment_checked row profile 3622808 2 (by decide +kernel)
+private theorem piece3622810 : CheckedRange (lowerCellOK row v) 3622810 4 :=
+  lowerSegment_checked row profile 3622810 4 (by decide +kernel)
+private theorem piece3622814 : CheckedRange (lowerCellOK row v) 3622814 2 :=
+  lowerSegment_checked row profile 3622814 2 (by decide +kernel)
+private theorem piece3622816 : CheckedRange (lowerCellOK row v) 3622816 64 :=
+  lowerSegment_checked row profile 3622816 64 (by decide +kernel)
+private theorem piece3622880 : CheckedRange (lowerCellOK row v) 3622880 2 :=
+  lowerSegment_checked row profile 3622880 2 (by decide +kernel)
+private theorem piece3622882 : CheckedRange (lowerCellOK row v) 3622882 4 :=
+  lowerSegment_checked row profile 3622882 4 (by decide +kernel)
+private theorem piece3622886 : CheckedRange (lowerCellOK row v) 3622886 2 :=
+  lowerSegment_checked row profile 3622886 2 (by decide +kernel)
+private theorem piece3622888 : CheckedRange (lowerCellOK row v) 3622888 4120 :=
+  lowerSegment_checked row profile 3622888 4120 (by decide +kernel)
+private theorem piece3627008 : CheckedRange (lowerCellOK row v) 3627008 2 :=
+  lowerSegment_checked row profile 3627008 2 (by decide +kernel)
+private theorem piece3627010 : CheckedRange (lowerCellOK row v) 3627010 4 :=
+  lowerSegment_checked row profile 3627010 4 (by decide +kernel)
+private theorem piece3627014 : CheckedRange (lowerCellOK row v) 3627014 2 :=
+  lowerSegment_checked row profile 3627014 2 (by decide +kernel)
+private theorem piece3627016 : CheckedRange (lowerCellOK row v) 3627016 16 :=
+  lowerSegment_checked row profile 3627016 16 (by decide +kernel)
+private theorem piece3627032 : CheckedRange (lowerCellOK row v) 3627032 2 :=
+  lowerSegment_checked row profile 3627032 2 (by decide +kernel)
+private theorem piece3627034 : CheckedRange (lowerCellOK row v) 3627034 4 :=
+  lowerSegment_checked row profile 3627034 4 (by decide +kernel)
+private theorem piece3627038 : CheckedRange (lowerCellOK row v) 3627038 2 :=
+  lowerSegment_checked row profile 3627038 2 (by decide +kernel)
+private theorem piece3627040 : CheckedRange (lowerCellOK row v) 3627040 64 :=
+  lowerSegment_checked row profile 3627040 64 (by decide +kernel)
+private theorem piece3627104 : CheckedRange (lowerCellOK row v) 3627104 2 :=
+  lowerSegment_checked row profile 3627104 2 (by decide +kernel)
+private theorem piece3627106 : CheckedRange (lowerCellOK row v) 3627106 4 :=
+  lowerSegment_checked row profile 3627106 4 (by decide +kernel)
+private theorem piece3627110 : CheckedRange (lowerCellOK row v) 3627110 2 :=
+  lowerSegment_checked row profile 3627110 2 (by decide +kernel)
+private theorem piece3627112 : CheckedRange (lowerCellOK row v) 3627112 16 :=
+  lowerSegment_checked row profile 3627112 16 (by decide +kernel)
+private theorem piece3627128 : CheckedRange (lowerCellOK row v) 3627128 2 :=
+  lowerSegment_checked row profile 3627128 2 (by decide +kernel)
+private theorem piece3627130 : CheckedRange (lowerCellOK row v) 3627130 4 :=
+  lowerSegment_checked row profile 3627130 4 (by decide +kernel)
+private theorem piece3627134 : CheckedRange (lowerCellOK row v) 3627134 2 :=
+  lowerSegment_checked row profile 3627134 2 (by decide +kernel)
+private theorem piece3627136 : CheckedRange (lowerCellOK row v) 3627136 256 :=
+  lowerSegment_checked row profile 3627136 256 (by decide +kernel)
+private theorem piece3627392 : CheckedRange (lowerCellOK row v) 3627392 2 :=
+  lowerSegment_checked row profile 3627392 2 (by decide +kernel)
+private theorem piece3627394 : CheckedRange (lowerCellOK row v) 3627394 4 :=
+  lowerSegment_checked row profile 3627394 4 (by decide +kernel)
+private theorem piece3627398 : CheckedRange (lowerCellOK row v) 3627398 2 :=
+  lowerSegment_checked row profile 3627398 2 (by decide +kernel)
+private theorem piece3627400 : CheckedRange (lowerCellOK row v) 3627400 16 :=
+  lowerSegment_checked row profile 3627400 16 (by decide +kernel)
+private theorem piece3627416 : CheckedRange (lowerCellOK row v) 3627416 2 :=
+  lowerSegment_checked row profile 3627416 2 (by decide +kernel)
+private theorem piece3627418 : CheckedRange (lowerCellOK row v) 3627418 4 :=
+  lowerSegment_checked row profile 3627418 4 (by decide +kernel)
+private theorem piece3627422 : CheckedRange (lowerCellOK row v) 3627422 2 :=
+  lowerSegment_checked row profile 3627422 2 (by decide +kernel)
+private theorem piece3627424 : CheckedRange (lowerCellOK row v) 3627424 64 :=
+  lowerSegment_checked row profile 3627424 64 (by decide +kernel)
+private theorem piece3627488 : CheckedRange (lowerCellOK row v) 3627488 2 :=
+  lowerSegment_checked row profile 3627488 2 (by decide +kernel)
+private theorem piece3627490 : CheckedRange (lowerCellOK row v) 3627490 4 :=
+  lowerSegment_checked row profile 3627490 4 (by decide +kernel)
+private theorem piece3627494 : CheckedRange (lowerCellOK row v) 3627494 2 :=
+  lowerSegment_checked row profile 3627494 2 (by decide +kernel)
+private theorem piece3627496 : CheckedRange (lowerCellOK row v) 3627496 1048 :=
+  lowerSegment_checked row profile 3627496 1048 (by decide +kernel)
+private theorem piece3628544 : CheckedRange (lowerCellOK row v) 3628544 2 :=
+  lowerSegment_checked row profile 3628544 2 (by decide +kernel)
+private theorem piece3628546 : CheckedRange (lowerCellOK row v) 3628546 4 :=
+  lowerSegment_checked row profile 3628546 4 (by decide +kernel)
+private theorem piece3628550 : CheckedRange (lowerCellOK row v) 3628550 2 :=
+  lowerSegment_checked row profile 3628550 2 (by decide +kernel)
+private theorem piece3628552 : CheckedRange (lowerCellOK row v) 3628552 16 :=
+  lowerSegment_checked row profile 3628552 16 (by decide +kernel)
+private theorem piece3628568 : CheckedRange (lowerCellOK row v) 3628568 2 :=
+  lowerSegment_checked row profile 3628568 2 (by decide +kernel)
+private theorem piece3628570 : CheckedRange (lowerCellOK row v) 3628570 4 :=
+  lowerSegment_checked row profile 3628570 4 (by decide +kernel)
+private theorem piece3628574 : CheckedRange (lowerCellOK row v) 3628574 2 :=
+  lowerSegment_checked row profile 3628574 2 (by decide +kernel)
+private theorem piece3628576 : CheckedRange (lowerCellOK row v) 3628576 64 :=
+  lowerSegment_checked row profile 3628576 64 (by decide +kernel)
+private theorem piece3628640 : CheckedRange (lowerCellOK row v) 3628640 2 :=
+  lowerSegment_checked row profile 3628640 2 (by decide +kernel)
+private theorem piece3628642 : CheckedRange (lowerCellOK row v) 3628642 4 :=
+  lowerSegment_checked row profile 3628642 4 (by decide +kernel)
+private theorem piece3628646 : CheckedRange (lowerCellOK row v) 3628646 2 :=
+  lowerSegment_checked row profile 3628646 2 (by decide +kernel)
+private theorem piece3628648 : CheckedRange (lowerCellOK row v) 3628648 16 :=
+  lowerSegment_checked row profile 3628648 16 (by decide +kernel)
+private theorem piece3628664 : CheckedRange (lowerCellOK row v) 3628664 2 :=
+  lowerSegment_checked row profile 3628664 2 (by decide +kernel)
+private theorem piece3628666 : CheckedRange (lowerCellOK row v) 3628666 4 :=
+  lowerSegment_checked row profile 3628666 4 (by decide +kernel)
+private theorem piece3628670 : CheckedRange (lowerCellOK row v) 3628670 2 :=
+  lowerSegment_checked row profile 3628670 2 (by decide +kernel)
+private theorem piece3628672 : CheckedRange (lowerCellOK row v) 3628672 256 :=
+  lowerSegment_checked row profile 3628672 256 (by decide +kernel)
+private theorem piece3628928 : CheckedRange (lowerCellOK row v) 3628928 2 :=
+  lowerSegment_checked row profile 3628928 2 (by decide +kernel)
+private theorem piece3628930 : CheckedRange (lowerCellOK row v) 3628930 4 :=
+  lowerSegment_checked row profile 3628930 4 (by decide +kernel)
+private theorem piece3628934 : CheckedRange (lowerCellOK row v) 3628934 2 :=
+  lowerSegment_checked row profile 3628934 2 (by decide +kernel)
+private theorem piece3628936 : CheckedRange (lowerCellOK row v) 3628936 16 :=
+  lowerSegment_checked row profile 3628936 16 (by decide +kernel)
+private theorem piece3628952 : CheckedRange (lowerCellOK row v) 3628952 2 :=
+  lowerSegment_checked row profile 3628952 2 (by decide +kernel)
+private theorem piece3628954 : CheckedRange (lowerCellOK row v) 3628954 4 :=
+  lowerSegment_checked row profile 3628954 4 (by decide +kernel)
+private theorem piece3628958 : CheckedRange (lowerCellOK row v) 3628958 2 :=
+  lowerSegment_checked row profile 3628958 2 (by decide +kernel)
+private theorem piece3628960 : CheckedRange (lowerCellOK row v) 3628960 64 :=
+  lowerSegment_checked row profile 3628960 64 (by decide +kernel)
+private theorem whole3602432_6 : CheckedRange (lowerCellOK row v) 3602432 6 :=
+  checkedRange_join (start:=3602432) (n:=2) (m:=4) piece3602432 piece3602434
+private theorem whole3602438_18 : CheckedRange (lowerCellOK row v) 3602438 18 :=
+  checkedRange_join (start:=3602438) (n:=2) (m:=16) piece3602438 piece3602440
+private theorem whole3602456_6 : CheckedRange (lowerCellOK row v) 3602456 6 :=
+  checkedRange_join (start:=3602456) (n:=2) (m:=4) piece3602456 piece3602458
+private theorem whole3602462_66 : CheckedRange (lowerCellOK row v) 3602462 66 :=
+  checkedRange_join (start:=3602462) (n:=2) (m:=64) piece3602462 piece3602464
+private theorem whole3602528_6 : CheckedRange (lowerCellOK row v) 3602528 6 :=
+  checkedRange_join (start:=3602528) (n:=2) (m:=4) piece3602528 piece3602530
+private theorem whole3602534_18 : CheckedRange (lowerCellOK row v) 3602534 18 :=
+  checkedRange_join (start:=3602534) (n:=2) (m:=16) piece3602534 piece3602536
+private theorem whole3602552_6 : CheckedRange (lowerCellOK row v) 3602552 6 :=
+  checkedRange_join (start:=3602552) (n:=2) (m:=4) piece3602552 piece3602554
+private theorem whole3602558_258 : CheckedRange (lowerCellOK row v) 3602558 258 :=
+  checkedRange_join (start:=3602558) (n:=2) (m:=256) piece3602558 piece3602560
+private theorem whole3602816_6 : CheckedRange (lowerCellOK row v) 3602816 6 :=
+  checkedRange_join (start:=3602816) (n:=2) (m:=4) piece3602816 piece3602818
+private theorem whole3602822_18 : CheckedRange (lowerCellOK row v) 3602822 18 :=
+  checkedRange_join (start:=3602822) (n:=2) (m:=16) piece3602822 piece3602824
+private theorem whole3602840_6 : CheckedRange (lowerCellOK row v) 3602840 6 :=
+  checkedRange_join (start:=3602840) (n:=2) (m:=4) piece3602840 piece3602842
+private theorem whole3602846_66 : CheckedRange (lowerCellOK row v) 3602846 66 :=
+  checkedRange_join (start:=3602846) (n:=2) (m:=64) piece3602846 piece3602848
+private theorem whole3602912_6 : CheckedRange (lowerCellOK row v) 3602912 6 :=
+  checkedRange_join (start:=3602912) (n:=2) (m:=4) piece3602912 piece3602914
+private theorem whole3602918_18 : CheckedRange (lowerCellOK row v) 3602918 18 :=
+  checkedRange_join (start:=3602918) (n:=2) (m:=16) piece3602918 piece3602920
+private theorem whole3602936_6 : CheckedRange (lowerCellOK row v) 3602936 6 :=
+  checkedRange_join (start:=3602936) (n:=2) (m:=4) piece3602936 piece3602938
+private theorem whole3602942_1026 : CheckedRange (lowerCellOK row v) 3602942 1026 :=
+  checkedRange_join (start:=3602942) (n:=2) (m:=1024) piece3602942 piece3602944
+private theorem whole3603968_6 : CheckedRange (lowerCellOK row v) 3603968 6 :=
+  checkedRange_join (start:=3603968) (n:=2) (m:=4) piece3603968 piece3603970
+private theorem whole3603974_18 : CheckedRange (lowerCellOK row v) 3603974 18 :=
+  checkedRange_join (start:=3603974) (n:=2) (m:=16) piece3603974 piece3603976
+private theorem whole3603992_6 : CheckedRange (lowerCellOK row v) 3603992 6 :=
+  checkedRange_join (start:=3603992) (n:=2) (m:=4) piece3603992 piece3603994
+private theorem whole3603998_66 : CheckedRange (lowerCellOK row v) 3603998 66 :=
+  checkedRange_join (start:=3603998) (n:=2) (m:=64) piece3603998 piece3604000
+private theorem whole3604064_6 : CheckedRange (lowerCellOK row v) 3604064 6 :=
+  checkedRange_join (start:=3604064) (n:=2) (m:=4) piece3604064 piece3604066
+private theorem whole3604070_18 : CheckedRange (lowerCellOK row v) 3604070 18 :=
+  checkedRange_join (start:=3604070) (n:=2) (m:=16) piece3604070 piece3604072
+private theorem whole3604088_6 : CheckedRange (lowerCellOK row v) 3604088 6 :=
+  checkedRange_join (start:=3604088) (n:=2) (m:=4) piece3604088 piece3604090
+private theorem whole3604094_258 : CheckedRange (lowerCellOK row v) 3604094 258 :=
+  checkedRange_join (start:=3604094) (n:=2) (m:=256) piece3604094 piece3604096
+private theorem whole3604352_6 : CheckedRange (lowerCellOK row v) 3604352 6 :=
+  checkedRange_join (start:=3604352) (n:=2) (m:=4) piece3604352 piece3604354
+private theorem whole3604358_18 : CheckedRange (lowerCellOK row v) 3604358 18 :=
+  checkedRange_join (start:=3604358) (n:=2) (m:=16) piece3604358 piece3604360
+private theorem whole3604376_6 : CheckedRange (lowerCellOK row v) 3604376 6 :=
+  checkedRange_join (start:=3604376) (n:=2) (m:=4) piece3604376 piece3604378
+private theorem whole3604382_66 : CheckedRange (lowerCellOK row v) 3604382 66 :=
+  checkedRange_join (start:=3604382) (n:=2) (m:=64) piece3604382 piece3604384
+private theorem whole3604448_6 : CheckedRange (lowerCellOK row v) 3604448 6 :=
+  checkedRange_join (start:=3604448) (n:=2) (m:=4) piece3604448 piece3604450
+private theorem whole3604454_18 : CheckedRange (lowerCellOK row v) 3604454 18 :=
+  checkedRange_join (start:=3604454) (n:=2) (m:=16) piece3604454 piece3604456
+private theorem whole3604472_6 : CheckedRange (lowerCellOK row v) 3604472 6 :=
+  checkedRange_join (start:=3604472) (n:=2) (m:=4) piece3604472 piece3604474
+private theorem whole3604478_18306 : CheckedRange (lowerCellOK row v) 3604478 18306 :=
+  checkedRange_join (start:=3604478) (n:=2) (m:=18304) piece3604478 piece3604480
+private theorem whole3622784_6 : CheckedRange (lowerCellOK row v) 3622784 6 :=
+  checkedRange_join (start:=3622784) (n:=2) (m:=4) piece3622784 piece3622786
+private theorem whole3622790_18 : CheckedRange (lowerCellOK row v) 3622790 18 :=
+  checkedRange_join (start:=3622790) (n:=2) (m:=16) piece3622790 piece3622792
+private theorem whole3622808_6 : CheckedRange (lowerCellOK row v) 3622808 6 :=
+  checkedRange_join (start:=3622808) (n:=2) (m:=4) piece3622808 piece3622810
+private theorem whole3622814_66 : CheckedRange (lowerCellOK row v) 3622814 66 :=
+  checkedRange_join (start:=3622814) (n:=2) (m:=64) piece3622814 piece3622816
+private theorem whole3622880_6 : CheckedRange (lowerCellOK row v) 3622880 6 :=
+  checkedRange_join (start:=3622880) (n:=2) (m:=4) piece3622880 piece3622882
+private theorem whole3622886_4122 : CheckedRange (lowerCellOK row v) 3622886 4122 :=
+  checkedRange_join (start:=3622886) (n:=2) (m:=4120) piece3622886 piece3622888
+private theorem whole3627008_6 : CheckedRange (lowerCellOK row v) 3627008 6 :=
+  checkedRange_join (start:=3627008) (n:=2) (m:=4) piece3627008 piece3627010
+private theorem whole3627014_18 : CheckedRange (lowerCellOK row v) 3627014 18 :=
+  checkedRange_join (start:=3627014) (n:=2) (m:=16) piece3627014 piece3627016
+private theorem whole3627032_6 : CheckedRange (lowerCellOK row v) 3627032 6 :=
+  checkedRange_join (start:=3627032) (n:=2) (m:=4) piece3627032 piece3627034
+private theorem whole3627038_66 : CheckedRange (lowerCellOK row v) 3627038 66 :=
+  checkedRange_join (start:=3627038) (n:=2) (m:=64) piece3627038 piece3627040
+private theorem whole3627104_6 : CheckedRange (lowerCellOK row v) 3627104 6 :=
+  checkedRange_join (start:=3627104) (n:=2) (m:=4) piece3627104 piece3627106
+private theorem whole3627110_18 : CheckedRange (lowerCellOK row v) 3627110 18 :=
+  checkedRange_join (start:=3627110) (n:=2) (m:=16) piece3627110 piece3627112
+private theorem whole3627128_6 : CheckedRange (lowerCellOK row v) 3627128 6 :=
+  checkedRange_join (start:=3627128) (n:=2) (m:=4) piece3627128 piece3627130
+private theorem whole3627134_258 : CheckedRange (lowerCellOK row v) 3627134 258 :=
+  checkedRange_join (start:=3627134) (n:=2) (m:=256) piece3627134 piece3627136
+private theorem whole3627392_6 : CheckedRange (lowerCellOK row v) 3627392 6 :=
+  checkedRange_join (start:=3627392) (n:=2) (m:=4) piece3627392 piece3627394
+private theorem whole3627398_18 : CheckedRange (lowerCellOK row v) 3627398 18 :=
+  checkedRange_join (start:=3627398) (n:=2) (m:=16) piece3627398 piece3627400
+private theorem whole3627416_6 : CheckedRange (lowerCellOK row v) 3627416 6 :=
+  checkedRange_join (start:=3627416) (n:=2) (m:=4) piece3627416 piece3627418
+private theorem whole3627422_66 : CheckedRange (lowerCellOK row v) 3627422 66 :=
+  checkedRange_join (start:=3627422) (n:=2) (m:=64) piece3627422 piece3627424
+private theorem whole3627488_6 : CheckedRange (lowerCellOK row v) 3627488 6 :=
+  checkedRange_join (start:=3627488) (n:=2) (m:=4) piece3627488 piece3627490
+private theorem whole3627494_1050 : CheckedRange (lowerCellOK row v) 3627494 1050 :=
+  checkedRange_join (start:=3627494) (n:=2) (m:=1048) piece3627494 piece3627496
+private theorem whole3628544_6 : CheckedRange (lowerCellOK row v) 3628544 6 :=
+  checkedRange_join (start:=3628544) (n:=2) (m:=4) piece3628544 piece3628546
+private theorem whole3628550_18 : CheckedRange (lowerCellOK row v) 3628550 18 :=
+  checkedRange_join (start:=3628550) (n:=2) (m:=16) piece3628550 piece3628552
+private theorem whole3628568_6 : CheckedRange (lowerCellOK row v) 3628568 6 :=
+  checkedRange_join (start:=3628568) (n:=2) (m:=4) piece3628568 piece3628570
+private theorem whole3628574_66 : CheckedRange (lowerCellOK row v) 3628574 66 :=
+  checkedRange_join (start:=3628574) (n:=2) (m:=64) piece3628574 piece3628576
+private theorem whole3628640_6 : CheckedRange (lowerCellOK row v) 3628640 6 :=
+  checkedRange_join (start:=3628640) (n:=2) (m:=4) piece3628640 piece3628642
+private theorem whole3628646_18 : CheckedRange (lowerCellOK row v) 3628646 18 :=
+  checkedRange_join (start:=3628646) (n:=2) (m:=16) piece3628646 piece3628648
+private theorem whole3628664_6 : CheckedRange (lowerCellOK row v) 3628664 6 :=
+  checkedRange_join (start:=3628664) (n:=2) (m:=4) piece3628664 piece3628666
+private theorem whole3628670_258 : CheckedRange (lowerCellOK row v) 3628670 258 :=
+  checkedRange_join (start:=3628670) (n:=2) (m:=256) piece3628670 piece3628672
+private theorem whole3628928_6 : CheckedRange (lowerCellOK row v) 3628928 6 :=
+  checkedRange_join (start:=3628928) (n:=2) (m:=4) piece3628928 piece3628930
+private theorem whole3628934_18 : CheckedRange (lowerCellOK row v) 3628934 18 :=
+  checkedRange_join (start:=3628934) (n:=2) (m:=16) piece3628934 piece3628936
+private theorem whole3628952_6 : CheckedRange (lowerCellOK row v) 3628952 6 :=
+  checkedRange_join (start:=3628952) (n:=2) (m:=4) piece3628952 piece3628954
+private theorem whole3628958_66 : CheckedRange (lowerCellOK row v) 3628958 66 :=
+  checkedRange_join (start:=3628958) (n:=2) (m:=64) piece3628958 piece3628960
+private theorem whole3602432_24 : CheckedRange (lowerCellOK row v) 3602432 24 :=
+  checkedRange_join (start:=3602432) (n:=6) (m:=18) whole3602432_6 whole3602438_18
+private theorem whole3602456_72 : CheckedRange (lowerCellOK row v) 3602456 72 :=
+  checkedRange_join (start:=3602456) (n:=6) (m:=66) whole3602456_6 whole3602462_66
+private theorem whole3602528_24 : CheckedRange (lowerCellOK row v) 3602528 24 :=
+  checkedRange_join (start:=3602528) (n:=6) (m:=18) whole3602528_6 whole3602534_18
+private theorem whole3602552_264 : CheckedRange (lowerCellOK row v) 3602552 264 :=
+  checkedRange_join (start:=3602552) (n:=6) (m:=258) whole3602552_6 whole3602558_258
+private theorem whole3602816_24 : CheckedRange (lowerCellOK row v) 3602816 24 :=
+  checkedRange_join (start:=3602816) (n:=6) (m:=18) whole3602816_6 whole3602822_18
+private theorem whole3602840_72 : CheckedRange (lowerCellOK row v) 3602840 72 :=
+  checkedRange_join (start:=3602840) (n:=6) (m:=66) whole3602840_6 whole3602846_66
+private theorem whole3602912_24 : CheckedRange (lowerCellOK row v) 3602912 24 :=
+  checkedRange_join (start:=3602912) (n:=6) (m:=18) whole3602912_6 whole3602918_18
+private theorem whole3602936_1032 : CheckedRange (lowerCellOK row v) 3602936 1032 :=
+  checkedRange_join (start:=3602936) (n:=6) (m:=1026) whole3602936_6 whole3602942_1026
+private theorem whole3603968_24 : CheckedRange (lowerCellOK row v) 3603968 24 :=
+  checkedRange_join (start:=3603968) (n:=6) (m:=18) whole3603968_6 whole3603974_18
+private theorem whole3603992_72 : CheckedRange (lowerCellOK row v) 3603992 72 :=
+  checkedRange_join (start:=3603992) (n:=6) (m:=66) whole3603992_6 whole3603998_66
+private theorem whole3604064_24 : CheckedRange (lowerCellOK row v) 3604064 24 :=
+  checkedRange_join (start:=3604064) (n:=6) (m:=18) whole3604064_6 whole3604070_18
+private theorem whole3604088_264 : CheckedRange (lowerCellOK row v) 3604088 264 :=
+  checkedRange_join (start:=3604088) (n:=6) (m:=258) whole3604088_6 whole3604094_258
+private theorem whole3604352_24 : CheckedRange (lowerCellOK row v) 3604352 24 :=
+  checkedRange_join (start:=3604352) (n:=6) (m:=18) whole3604352_6 whole3604358_18
+private theorem whole3604376_72 : CheckedRange (lowerCellOK row v) 3604376 72 :=
+  checkedRange_join (start:=3604376) (n:=6) (m:=66) whole3604376_6 whole3604382_66
+private theorem whole3604448_24 : CheckedRange (lowerCellOK row v) 3604448 24 :=
+  checkedRange_join (start:=3604448) (n:=6) (m:=18) whole3604448_6 whole3604454_18
+private theorem whole3604472_18312 : CheckedRange (lowerCellOK row v) 3604472 18312 :=
+  checkedRange_join (start:=3604472) (n:=6) (m:=18306) whole3604472_6 whole3604478_18306
+private theorem whole3622784_24 : CheckedRange (lowerCellOK row v) 3622784 24 :=
+  checkedRange_join (start:=3622784) (n:=6) (m:=18) whole3622784_6 whole3622790_18
+private theorem whole3622808_72 : CheckedRange (lowerCellOK row v) 3622808 72 :=
+  checkedRange_join (start:=3622808) (n:=6) (m:=66) whole3622808_6 whole3622814_66
+private theorem whole3622880_4128 : CheckedRange (lowerCellOK row v) 3622880 4128 :=
+  checkedRange_join (start:=3622880) (n:=6) (m:=4122) whole3622880_6 whole3622886_4122
+private theorem whole3627008_24 : CheckedRange (lowerCellOK row v) 3627008 24 :=
+  checkedRange_join (start:=3627008) (n:=6) (m:=18) whole3627008_6 whole3627014_18
+private theorem whole3627032_72 : CheckedRange (lowerCellOK row v) 3627032 72 :=
+  checkedRange_join (start:=3627032) (n:=6) (m:=66) whole3627032_6 whole3627038_66
+private theorem whole3627104_24 : CheckedRange (lowerCellOK row v) 3627104 24 :=
+  checkedRange_join (start:=3627104) (n:=6) (m:=18) whole3627104_6 whole3627110_18
+private theorem whole3627128_264 : CheckedRange (lowerCellOK row v) 3627128 264 :=
+  checkedRange_join (start:=3627128) (n:=6) (m:=258) whole3627128_6 whole3627134_258
+private theorem whole3627392_24 : CheckedRange (lowerCellOK row v) 3627392 24 :=
+  checkedRange_join (start:=3627392) (n:=6) (m:=18) whole3627392_6 whole3627398_18
+private theorem whole3627416_72 : CheckedRange (lowerCellOK row v) 3627416 72 :=
+  checkedRange_join (start:=3627416) (n:=6) (m:=66) whole3627416_6 whole3627422_66
+private theorem whole3627488_1056 : CheckedRange (lowerCellOK row v) 3627488 1056 :=
+  checkedRange_join (start:=3627488) (n:=6) (m:=1050) whole3627488_6 whole3627494_1050
+private theorem whole3628544_24 : CheckedRange (lowerCellOK row v) 3628544 24 :=
+  checkedRange_join (start:=3628544) (n:=6) (m:=18) whole3628544_6 whole3628550_18
+private theorem whole3628568_72 : CheckedRange (lowerCellOK row v) 3628568 72 :=
+  checkedRange_join (start:=3628568) (n:=6) (m:=66) whole3628568_6 whole3628574_66
+private theorem whole3628640_24 : CheckedRange (lowerCellOK row v) 3628640 24 :=
+  checkedRange_join (start:=3628640) (n:=6) (m:=18) whole3628640_6 whole3628646_18
+private theorem whole3628664_264 : CheckedRange (lowerCellOK row v) 3628664 264 :=
+  checkedRange_join (start:=3628664) (n:=6) (m:=258) whole3628664_6 whole3628670_258
+private theorem whole3628928_24 : CheckedRange (lowerCellOK row v) 3628928 24 :=
+  checkedRange_join (start:=3628928) (n:=6) (m:=18) whole3628928_6 whole3628934_18
+private theorem whole3628952_72 : CheckedRange (lowerCellOK row v) 3628952 72 :=
+  checkedRange_join (start:=3628952) (n:=6) (m:=66) whole3628952_6 whole3628958_66
+private theorem whole3602432_96 : CheckedRange (lowerCellOK row v) 3602432 96 :=
+  checkedRange_join (start:=3602432) (n:=24) (m:=72) whole3602432_24 whole3602456_72
+private theorem whole3602528_288 : CheckedRange (lowerCellOK row v) 3602528 288 :=
+  checkedRange_join (start:=3602528) (n:=24) (m:=264) whole3602528_24 whole3602552_264
+private theorem whole3602816_96 : CheckedRange (lowerCellOK row v) 3602816 96 :=
+  checkedRange_join (start:=3602816) (n:=24) (m:=72) whole3602816_24 whole3602840_72
+private theorem whole3602912_1056 : CheckedRange (lowerCellOK row v) 3602912 1056 :=
+  checkedRange_join (start:=3602912) (n:=24) (m:=1032) whole3602912_24 whole3602936_1032
+private theorem whole3603968_96 : CheckedRange (lowerCellOK row v) 3603968 96 :=
+  checkedRange_join (start:=3603968) (n:=24) (m:=72) whole3603968_24 whole3603992_72
+private theorem whole3604064_288 : CheckedRange (lowerCellOK row v) 3604064 288 :=
+  checkedRange_join (start:=3604064) (n:=24) (m:=264) whole3604064_24 whole3604088_264
+private theorem whole3604352_96 : CheckedRange (lowerCellOK row v) 3604352 96 :=
+  checkedRange_join (start:=3604352) (n:=24) (m:=72) whole3604352_24 whole3604376_72
+private theorem whole3604448_18336 : CheckedRange (lowerCellOK row v) 3604448 18336 :=
+  checkedRange_join (start:=3604448) (n:=24) (m:=18312) whole3604448_24 whole3604472_18312
+private theorem whole3622784_96 : CheckedRange (lowerCellOK row v) 3622784 96 :=
+  checkedRange_join (start:=3622784) (n:=24) (m:=72) whole3622784_24 whole3622808_72
+private theorem whole3622880_4152 : CheckedRange (lowerCellOK row v) 3622880 4152 :=
+  checkedRange_join (start:=3622880) (n:=4128) (m:=24) whole3622880_4128 whole3627008_24
+private theorem whole3627032_96 : CheckedRange (lowerCellOK row v) 3627032 96 :=
+  checkedRange_join (start:=3627032) (n:=72) (m:=24) whole3627032_72 whole3627104_24
+private theorem whole3627128_288 : CheckedRange (lowerCellOK row v) 3627128 288 :=
+  checkedRange_join (start:=3627128) (n:=264) (m:=24) whole3627128_264 whole3627392_24
+private theorem whole3627416_1128 : CheckedRange (lowerCellOK row v) 3627416 1128 :=
+  checkedRange_join (start:=3627416) (n:=72) (m:=1056) whole3627416_72 whole3627488_1056
+private theorem whole3628544_96 : CheckedRange (lowerCellOK row v) 3628544 96 :=
+  checkedRange_join (start:=3628544) (n:=24) (m:=72) whole3628544_24 whole3628568_72
+private theorem whole3628640_288 : CheckedRange (lowerCellOK row v) 3628640 288 :=
+  checkedRange_join (start:=3628640) (n:=24) (m:=264) whole3628640_24 whole3628664_264
+private theorem whole3628928_96 : CheckedRange (lowerCellOK row v) 3628928 96 :=
+  checkedRange_join (start:=3628928) (n:=24) (m:=72) whole3628928_24 whole3628952_72
+private theorem whole3602432_384 : CheckedRange (lowerCellOK row v) 3602432 384 :=
+  checkedRange_join (start:=3602432) (n:=96) (m:=288) whole3602432_96 whole3602528_288
+private theorem whole3602816_1152 : CheckedRange (lowerCellOK row v) 3602816 1152 :=
+  checkedRange_join (start:=3602816) (n:=96) (m:=1056) whole3602816_96 whole3602912_1056
+private theorem whole3603968_384 : CheckedRange (lowerCellOK row v) 3603968 384 :=
+  checkedRange_join (start:=3603968) (n:=96) (m:=288) whole3603968_96 whole3604064_288
+private theorem whole3604352_18432 : CheckedRange (lowerCellOK row v) 3604352 18432 :=
+  checkedRange_join (start:=3604352) (n:=96) (m:=18336) whole3604352_96 whole3604448_18336
+private theorem whole3622784_4248 : CheckedRange (lowerCellOK row v) 3622784 4248 :=
+  checkedRange_join (start:=3622784) (n:=96) (m:=4152) whole3622784_96 whole3622880_4152
+private theorem whole3627032_384 : CheckedRange (lowerCellOK row v) 3627032 384 :=
+  checkedRange_join (start:=3627032) (n:=96) (m:=288) whole3627032_96 whole3627128_288
+private theorem whole3627416_1224 : CheckedRange (lowerCellOK row v) 3627416 1224 :=
+  checkedRange_join (start:=3627416) (n:=1128) (m:=96) whole3627416_1128 whole3628544_96
+private theorem whole3628640_384 : CheckedRange (lowerCellOK row v) 3628640 384 :=
+  checkedRange_join (start:=3628640) (n:=288) (m:=96) whole3628640_288 whole3628928_96
+private theorem whole3602432_1536 : CheckedRange (lowerCellOK row v) 3602432 1536 :=
+  checkedRange_join (start:=3602432) (n:=384) (m:=1152) whole3602432_384 whole3602816_1152
+private theorem whole3603968_18816 : CheckedRange (lowerCellOK row v) 3603968 18816 :=
+  checkedRange_join (start:=3603968) (n:=384) (m:=18432) whole3603968_384 whole3604352_18432
+private theorem whole3622784_4632 : CheckedRange (lowerCellOK row v) 3622784 4632 :=
+  checkedRange_join (start:=3622784) (n:=4248) (m:=384) whole3622784_4248 whole3627032_384
+private theorem whole3627416_1608 : CheckedRange (lowerCellOK row v) 3627416 1608 :=
+  checkedRange_join (start:=3627416) (n:=1224) (m:=384) whole3627416_1224 whole3628640_384
+private theorem whole3602432_20352 : CheckedRange (lowerCellOK row v) 3602432 20352 :=
+  checkedRange_join (start:=3602432) (n:=1536) (m:=18816) whole3602432_1536 whole3603968_18816
+private theorem whole3622784_6240 : CheckedRange (lowerCellOK row v) 3622784 6240 :=
+  checkedRange_join (start:=3622784) (n:=4632) (m:=1608) whole3622784_4632 whole3627416_1608
+private theorem whole3602432_26592 : CheckedRange (lowerCellOK row v) 3602432 26592 :=
+  checkedRange_join (start:=3602432) (n:=20352) (m:=6240) whole3602432_20352 whole3622784_6240
+theorem checked3602432 : CheckedRange (lowerCellOK row v) 3602432 26592 := whole3602432_26592
+end Favard.BalancedRows.FlatRunMesh4194304From8To16Lower

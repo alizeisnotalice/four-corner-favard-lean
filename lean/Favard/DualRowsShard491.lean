@@ -1,0 +1,56 @@
+import Favard.DualRowsShard491Positive000
+import Favard.DualRowsShard491Positive001
+import Favard.DualRowsShard491Positive002
+import Favard.DualRowsShard491Positive003
+import Favard.DualRowsShard491Positive004
+import Favard.DualRowsShard491Positive005
+import Favard.DualRowsShard491Positive006
+import Favard.DualRowsShard491Positive007
+import Favard.DualRowsShard491Vertex000
+import Favard.DualRowsShard491Vertex001
+import Favard.DualRowsShard491Vertex002
+import Favard.DualRowsShard491Vertex003
+import Favard.DualRowsShard491Vertex004
+import Favard.DualRowsShard491Vertex005
+import Favard.DualRowsShard491Vertex006
+import Favard.DualRowsShard491Vertex007
+import Favard.DualRowsShard491Vertex008
+import Favard.DualRowsShard491Vertex009
+import Favard.DualRowsShard491Vertex010
+import Favard.DualRowsShard491Vertex011
+import Favard.DualRowsShard491Vertex012
+import Favard.DualRowsShard491Vertex013
+import Favard.DualRowsShard491Vertex014
+import Favard.DualRowsShard491Vertex015
+import Favard.DualRowsShard491Vertex016
+import Favard.DualRowsShard491Vertex017
+import Favard.DualRowsShard491Vertex018
+import Favard.DualRowsShard491Vertex019
+import Favard.DualRowsShard491Vertex020
+import Favard.DualRowsShard491Vertex021
+import Favard.DualRowsShard491Vertex022
+import Favard.DualRowsShard491Edge000
+import Favard.DualRowsShard491Edge001
+import Favard.DualRowsShard491Edge002
+import Favard.DualRowsShard491Edge003
+import Favard.DualRowsShard491Edge004
+import Favard.DualRowsShard491Edge005
+import Favard.DualRowsShard491Edge006
+import Favard.DualRowsShard491Edge007
+import Favard.DualRowsShard491Cell000
+import Favard.DualRowsShard491Cell001
+import Favard.DualRowsShard491Cell002
+import Favard.DualRowsShard491Cell003
+import Favard.DualRowsShard491Cell004
+import Favard.DualRowsShard491Cell005
+
+namespace Favard.DualRows
+set_option maxRecDepth 100000
+theorem row491Sharded_checked : Checked row491Sharded := by
+  refine checked_packed_vertices_affine_split row491Sharded row491Vertices (by decide +kernel)
+    (by decide +kernel) (by decide +kernel) ?_ ?_ ?_ ?_
+  · exact (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (by trivial) row491Sharded_positive_0000) row491Sharded_positive_0096) row491Sharded_positive_0192) row491Sharded_positive_0288) row491Sharded_positive_0384) row491Sharded_positive_0480) row491Sharded_positive_0576) row491Sharded_positive_0672)
+  · exact (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (by trivial) row491Sharded_vertex_0000) row491Sharded_vertex_0016) row491Sharded_vertex_0032) row491Sharded_vertex_0048) row491Sharded_vertex_0064) row491Sharded_vertex_0080) row491Sharded_vertex_0096) row491Sharded_vertex_0112) row491Sharded_vertex_0128) row491Sharded_vertex_0144) row491Sharded_vertex_0160) row491Sharded_vertex_0176) row491Sharded_vertex_0192) row491Sharded_vertex_0208) row491Sharded_vertex_0224) row491Sharded_vertex_0240) row491Sharded_vertex_0256) row491Sharded_vertex_0272) row491Sharded_vertex_0288) row491Sharded_vertex_0304) row491Sharded_vertex_0320) row491Sharded_vertex_0336) row491Sharded_vertex_0352)
+  · exact (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (by trivial) row491Sharded_edge_0000) row491Sharded_edge_0048) row491Sharded_edge_0096) row491Sharded_edge_0144) row491Sharded_edge_0192) row491Sharded_edge_0240) row491Sharded_edge_0288) row491Sharded_edge_0336)
+  · exact (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (by trivial) row491Sharded_cell_0000) row491Sharded_cell_0016) row491Sharded_cell_0032) row491Sharded_cell_0048) row491Sharded_cell_0064) row491Sharded_cell_0080)
+end Favard.DualRows

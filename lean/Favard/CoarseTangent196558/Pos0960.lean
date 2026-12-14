@@ -1,0 +1,70 @@
+import Favard.CoarseTangent196558.Data
+namespace Favard.CoarseTangent196558
+open DualRows
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+theorem pos960 : checkRange (posTest row) 122880 128 = true := by decide +kernel
+theorem pos961 : checkRange (posTest row) 123008 128 = true := by decide +kernel
+theorem pos962 : checkRange (posTest row) 123136 128 = true := by decide +kernel
+theorem pos963 : checkRange (posTest row) 123264 128 = true := by decide +kernel
+theorem pos964 : checkRange (posTest row) 123392 128 = true := by decide +kernel
+theorem pos965 : checkRange (posTest row) 123520 128 = true := by decide +kernel
+theorem pos966 : checkRange (posTest row) 123648 128 = true := by decide +kernel
+theorem pos967 : checkRange (posTest row) 123776 128 = true := by decide +kernel
+theorem pos968 : checkRange (posTest row) 123904 128 = true := by decide +kernel
+theorem pos969 : checkRange (posTest row) 124032 128 = true := by decide +kernel
+theorem pos970 : checkRange (posTest row) 124160 128 = true := by decide +kernel
+theorem pos971 : checkRange (posTest row) 124288 128 = true := by decide +kernel
+theorem pos972 : checkRange (posTest row) 124416 128 = true := by decide +kernel
+theorem pos973 : checkRange (posTest row) 124544 128 = true := by decide +kernel
+theorem pos974 : checkRange (posTest row) 124672 128 = true := by decide +kernel
+theorem pos975 : checkRange (posTest row) 124800 128 = true := by decide +kernel
+theorem pos976 : checkRange (posTest row) 124928 128 = true := by decide +kernel
+theorem pos977 : checkRange (posTest row) 125056 128 = true := by decide +kernel
+theorem pos978 : checkRange (posTest row) 125184 128 = true := by decide +kernel
+theorem pos979 : checkRange (posTest row) 125312 128 = true := by decide +kernel
+theorem pos980 : checkRange (posTest row) 125440 128 = true := by decide +kernel
+theorem pos981 : checkRange (posTest row) 125568 128 = true := by decide +kernel
+theorem pos982 : checkRange (posTest row) 125696 128 = true := by decide +kernel
+theorem pos983 : checkRange (posTest row) 125824 128 = true := by decide +kernel
+theorem pos984 : checkRange (posTest row) 125952 128 = true := by decide +kernel
+theorem pos985 : checkRange (posTest row) 126080 128 = true := by decide +kernel
+theorem pos986 : checkRange (posTest row) 126208 128 = true := by decide +kernel
+theorem pos987 : checkRange (posTest row) 126336 128 = true := by decide +kernel
+theorem pos988 : checkRange (posTest row) 126464 128 = true := by decide +kernel
+theorem pos989 : checkRange (posTest row) 126592 128 = true := by decide +kernel
+theorem pos990 : checkRange (posTest row) 126720 128 = true := by decide +kernel
+theorem pos991 : checkRange (posTest row) 126848 128 = true := by decide +kernel
+theorem pos992 : checkRange (posTest row) 126976 128 = true := by decide +kernel
+theorem pos993 : checkRange (posTest row) 127104 128 = true := by decide +kernel
+theorem pos994 : checkRange (posTest row) 127232 128 = true := by decide +kernel
+theorem pos995 : checkRange (posTest row) 127360 128 = true := by decide +kernel
+theorem pos996 : checkRange (posTest row) 127488 128 = true := by decide +kernel
+theorem pos997 : checkRange (posTest row) 127616 128 = true := by decide +kernel
+theorem pos998 : checkRange (posTest row) 127744 128 = true := by decide +kernel
+theorem pos999 : checkRange (posTest row) 127872 128 = true := by decide +kernel
+theorem pos1000 : checkRange (posTest row) 128000 128 = true := by decide +kernel
+theorem pos1001 : checkRange (posTest row) 128128 128 = true := by decide +kernel
+theorem pos1002 : checkRange (posTest row) 128256 128 = true := by decide +kernel
+theorem pos1003 : checkRange (posTest row) 128384 128 = true := by decide +kernel
+theorem pos1004 : checkRange (posTest row) 128512 128 = true := by decide +kernel
+theorem pos1005 : checkRange (posTest row) 128640 128 = true := by decide +kernel
+theorem pos1006 : checkRange (posTest row) 128768 128 = true := by decide +kernel
+theorem pos1007 : checkRange (posTest row) 128896 128 = true := by decide +kernel
+theorem pos1008 : checkRange (posTest row) 129024 128 = true := by decide +kernel
+theorem pos1009 : checkRange (posTest row) 129152 128 = true := by decide +kernel
+theorem pos1010 : checkRange (posTest row) 129280 128 = true := by decide +kernel
+theorem pos1011 : checkRange (posTest row) 129408 128 = true := by decide +kernel
+theorem pos1012 : checkRange (posTest row) 129536 128 = true := by decide +kernel
+theorem pos1013 : checkRange (posTest row) 129664 128 = true := by decide +kernel
+theorem pos1014 : checkRange (posTest row) 129792 128 = true := by decide +kernel
+theorem pos1015 : checkRange (posTest row) 129920 128 = true := by decide +kernel
+theorem pos1016 : checkRange (posTest row) 130048 128 = true := by decide +kernel
+theorem pos1017 : checkRange (posTest row) 130176 128 = true := by decide +kernel
+theorem pos1018 : checkRange (posTest row) 130304 128 = true := by decide +kernel
+theorem pos1019 : checkRange (posTest row) 130432 128 = true := by decide +kernel
+theorem pos1020 : checkRange (posTest row) 130560 128 = true := by decide +kernel
+theorem pos1021 : checkRange (posTest row) 130688 128 = true := by decide +kernel
+theorem pos1022 : checkRange (posTest row) 130816 128 = true := by decide +kernel
+theorem pos1023 : checkRange (posTest row) 130944 128 = true := by decide +kernel
+end Favard.CoarseTangent196558

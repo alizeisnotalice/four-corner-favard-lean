@@ -1,0 +1,31 @@
+import Favard.CoarseTangent276372.Data
+import Favard.CorrelatedDualEdgePackets
+namespace Favard.CoarseTangent276372
+open DualRows
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+theorem ratio3720 : DualCorrelated.edgePacketOK row 128 476160 = true := by decide +kernel
+theorem ratio3721 : DualCorrelated.edgePacketOK row 128 476288 = true := by decide +kernel
+theorem ratio3722 : DualCorrelated.edgePacketOK row 128 476416 = true := by decide +kernel
+theorem ratio3723 : DualCorrelated.edgePacketOK row 128 476544 = true := by decide +kernel
+theorem ratio3724 : DualCorrelated.edgePacketOK row 128 476672 = true := by decide +kernel
+theorem ratio3725 : DualCorrelated.edgePacketOK row 128 476800 = true := by decide +kernel
+theorem ratio3726 : DualCorrelated.edgePacketOK row 128 476928 = true := by decide +kernel
+theorem ratio3727 : DualCorrelated.edgePacketOK row 128 477056 = true := by decide +kernel
+theorem ratio3728 : DualCorrelated.edgePacketOK row 128 477184 = true := by decide +kernel
+theorem ratio3729 : DualCorrelated.edgePacketOK row 128 477312 = true := by decide +kernel
+theorem ratio3730 : DualCorrelated.edgePacketOK row 128 477440 = true := by decide +kernel
+theorem ratio3731 : DualCorrelated.edgePacketOK row 128 477568 = true := by decide +kernel
+theorem ratio3732 : DualCorrelated.edgePacketOK row 128 477696 = true := by decide +kernel
+theorem ratio3733 : DualCorrelated.edgePacketOK row 128 477824 = true := by decide +kernel
+theorem ratio3734 : DualCorrelated.edgePacketOK row 128 477952 = true := by decide +kernel
+theorem ratio3735 : DualCorrelated.edgePacketOK row 128 478080 = true := by decide +kernel
+theorem ratio3736 : DualCorrelated.edgePacketOK row 128 478208 = true := by decide +kernel
+theorem ratio3737 : DualCorrelated.edgePacketOK row 128 478336 = true := by decide +kernel
+theorem ratio3738 : DualCorrelated.edgePacketOK row 128 478464 = true := by decide +kernel
+theorem ratio3739 : DualCorrelated.edgePacketOK row 128 478592 = true := by decide +kernel
+theorem ratio3740 : DualCorrelated.edgePacketOK row 128 478720 = true := by decide +kernel
+theorem ratio3741 : DualCorrelated.edgePacketOK row 128 478848 = true := by decide +kernel
+theorem ratio3742 : DualCorrelated.edgePacketOK row 128 478976 = true := by decide +kernel
+theorem ratio3743 : DualCorrelated.edgePacketOK row 128 479104 = true := by decide +kernel
+end Favard.CoarseTangent276372

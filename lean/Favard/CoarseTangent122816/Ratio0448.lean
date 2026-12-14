@@ -1,0 +1,39 @@
+import Favard.CoarseTangent122816.Data
+import Favard.DualRowsPacked
+namespace Favard.CoarseTangent122816
+open DualRows
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+theorem ratio448 : edgeVec row 128 57344 = true := by decide +kernel
+theorem ratio449 : edgeVec row 128 57472 = true := by decide +kernel
+theorem ratio450 : edgeVec row 128 57600 = true := by decide +kernel
+theorem ratio451 : edgeVec row 128 57728 = true := by decide +kernel
+theorem ratio452 : edgeVec row 128 57856 = true := by decide +kernel
+theorem ratio453 : edgeVec row 128 57984 = true := by decide +kernel
+theorem ratio454 : edgeVec row 128 58112 = true := by decide +kernel
+theorem ratio455 : edgeVec row 128 58240 = true := by decide +kernel
+theorem ratio456 : edgeVec row 128 58368 = true := by decide +kernel
+theorem ratio457 : edgeVec row 128 58496 = true := by decide +kernel
+theorem ratio458 : edgeVec row 128 58624 = true := by decide +kernel
+theorem ratio459 : edgeVec row 128 58752 = true := by decide +kernel
+theorem ratio460 : edgeVec row 128 58880 = true := by decide +kernel
+theorem ratio461 : edgeVec row 128 59008 = true := by decide +kernel
+theorem ratio462 : edgeVec row 128 59136 = true := by decide +kernel
+theorem ratio463 : edgeVec row 128 59264 = true := by decide +kernel
+theorem ratio464 : edgeVec row 128 59392 = true := by decide +kernel
+theorem ratio465 : edgeVec row 128 59520 = true := by decide +kernel
+theorem ratio466 : edgeVec row 128 59648 = true := by decide +kernel
+theorem ratio467 : edgeVec row 128 59776 = true := by decide +kernel
+theorem ratio468 : edgeVec row 128 59904 = true := by decide +kernel
+theorem ratio469 : edgeVec row 128 60032 = true := by decide +kernel
+theorem ratio470 : edgeVec row 128 60160 = true := by decide +kernel
+theorem ratio471 : edgeVec row 128 60288 = true := by decide +kernel
+theorem ratio472 : edgeVec row 128 60416 = true := by decide +kernel
+theorem ratio473 : edgeVec row 128 60544 = true := by decide +kernel
+theorem ratio474 : edgeVec row 128 60672 = true := by decide +kernel
+theorem ratio475 : edgeVec row 128 60800 = true := by decide +kernel
+theorem ratio476 : edgeVec row 128 60928 = true := by decide +kernel
+theorem ratio477 : edgeVec row 128 61056 = true := by decide +kernel
+theorem ratio478 : edgeVec row 128 61184 = true := by decide +kernel
+theorem ratio479 : edgeVec row 128 61312 = true := by decide +kernel
+end Favard.CoarseTangent122816

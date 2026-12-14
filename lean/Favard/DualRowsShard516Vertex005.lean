@@ -1,0 +1,89 @@
+import Favard.DualRowsShard516Data
+
+namespace Favard.DualRows
+set_option maxRecDepth 100000
+set_option maxHeartbeats 1000000000
+theorem row516Sharded_vertex_0640 : packetShard (fun n e => vertexAffineVec row516Sharded row516Vertices n e) 184321 640 81 := by
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  trivial
+end Favard.DualRows

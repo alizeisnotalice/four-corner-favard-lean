@@ -1,0 +1,24 @@
+import Favard.DualRowsShard537Data
+
+namespace Favard.DualRows
+set_option maxRecDepth 100000
+set_option maxHeartbeats 1000000000
+theorem row537Sharded_vertex_0656 : packetShard (fun n e => vertexVec row537Sharded row537Vertices n e) 184321 656 16 := by
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  refine ⟨?_, by decide +kernel⟩
+  trivial
+end Favard.DualRows

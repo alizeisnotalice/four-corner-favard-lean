@@ -1,0 +1,99 @@
+import Favard.DualRowsShard544Positive000
+import Favard.DualRowsShard544Positive001
+import Favard.DualRowsShard544Positive002
+import Favard.DualRowsShard544Positive003
+import Favard.DualRowsShard544Positive004
+import Favard.DualRowsShard544Positive005
+import Favard.DualRowsShard544Positive006
+import Favard.DualRowsShard544Positive007
+import Favard.DualRowsShard544Positive008
+import Favard.DualRowsShard544Positive009
+import Favard.DualRowsShard544Positive010
+import Favard.DualRowsShard544Positive011
+import Favard.DualRowsShard544Positive012
+import Favard.DualRowsShard544Positive013
+import Favard.DualRowsShard544Positive014
+import Favard.DualRowsShard544Vertex000
+import Favard.DualRowsShard544Vertex001
+import Favard.DualRowsShard544Vertex002
+import Favard.DualRowsShard544Vertex003
+import Favard.DualRowsShard544Vertex004
+import Favard.DualRowsShard544Vertex005
+import Favard.DualRowsShard544Vertex006
+import Favard.DualRowsShard544Vertex007
+import Favard.DualRowsShard544Vertex008
+import Favard.DualRowsShard544Vertex009
+import Favard.DualRowsShard544Vertex010
+import Favard.DualRowsShard544Vertex011
+import Favard.DualRowsShard544Vertex012
+import Favard.DualRowsShard544Vertex013
+import Favard.DualRowsShard544Vertex014
+import Favard.DualRowsShard544Vertex015
+import Favard.DualRowsShard544Vertex016
+import Favard.DualRowsShard544Vertex017
+import Favard.DualRowsShard544Vertex018
+import Favard.DualRowsShard544Vertex019
+import Favard.DualRowsShard544Vertex020
+import Favard.DualRowsShard544Vertex021
+import Favard.DualRowsShard544Vertex022
+import Favard.DualRowsShard544Vertex023
+import Favard.DualRowsShard544Vertex024
+import Favard.DualRowsShard544Vertex025
+import Favard.DualRowsShard544Vertex026
+import Favard.DualRowsShard544Vertex027
+import Favard.DualRowsShard544Vertex028
+import Favard.DualRowsShard544Vertex029
+import Favard.DualRowsShard544Vertex030
+import Favard.DualRowsShard544Vertex031
+import Favard.DualRowsShard544Vertex032
+import Favard.DualRowsShard544Vertex033
+import Favard.DualRowsShard544Vertex034
+import Favard.DualRowsShard544Vertex035
+import Favard.DualRowsShard544Vertex036
+import Favard.DualRowsShard544Vertex037
+import Favard.DualRowsShard544Vertex038
+import Favard.DualRowsShard544Vertex039
+import Favard.DualRowsShard544Vertex040
+import Favard.DualRowsShard544Vertex041
+import Favard.DualRowsShard544Vertex042
+import Favard.DualRowsShard544Vertex043
+import Favard.DualRowsShard544Vertex044
+import Favard.DualRowsShard544Vertex045
+import Favard.DualRowsShard544Edge000
+import Favard.DualRowsShard544Edge001
+import Favard.DualRowsShard544Edge002
+import Favard.DualRowsShard544Edge003
+import Favard.DualRowsShard544Edge004
+import Favard.DualRowsShard544Edge005
+import Favard.DualRowsShard544Edge006
+import Favard.DualRowsShard544Edge007
+import Favard.DualRowsShard544Edge008
+import Favard.DualRowsShard544Edge009
+import Favard.DualRowsShard544Edge010
+import Favard.DualRowsShard544Edge011
+import Favard.DualRowsShard544Edge012
+import Favard.DualRowsShard544Edge013
+import Favard.DualRowsShard544Edge014
+import Favard.DualRowsShard544Cell000
+import Favard.DualRowsShard544Cell001
+import Favard.DualRowsShard544Cell002
+import Favard.DualRowsShard544Cell003
+import Favard.DualRowsShard544Cell004
+import Favard.DualRowsShard544Cell005
+import Favard.DualRowsShard544Cell006
+import Favard.DualRowsShard544Cell007
+import Favard.DualRowsShard544Cell008
+import Favard.DualRowsShard544Cell009
+import Favard.DualRowsShard544Cell010
+import Favard.DualRowsShard544Cell011
+
+namespace Favard.DualRows
+set_option maxRecDepth 100000
+theorem row544Sharded_checked : Checked row544Sharded := by
+  refine checked_packed_vertices_affine_split row544Sharded row544Vertices (by decide +kernel)
+    (by decide +kernel) (by decide +kernel) ?_ ?_ ?_ ?_
+  · exact (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (by trivial) row544Sharded_positive_0000) row544Sharded_positive_0096) row544Sharded_positive_0192) row544Sharded_positive_0288) row544Sharded_positive_0384) row544Sharded_positive_0480) row544Sharded_positive_0576) row544Sharded_positive_0672) row544Sharded_positive_0768) row544Sharded_positive_0864) row544Sharded_positive_0960) row544Sharded_positive_1056) row544Sharded_positive_1152) row544Sharded_positive_1248) row544Sharded_positive_1344)
+  · exact (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (by trivial) row544Sharded_vertex_0000) row544Sharded_vertex_0016) row544Sharded_vertex_0032) row544Sharded_vertex_0048) row544Sharded_vertex_0064) row544Sharded_vertex_0080) row544Sharded_vertex_0096) row544Sharded_vertex_0112) row544Sharded_vertex_0128) row544Sharded_vertex_0144) row544Sharded_vertex_0160) row544Sharded_vertex_0176) row544Sharded_vertex_0192) row544Sharded_vertex_0208) row544Sharded_vertex_0224) row544Sharded_vertex_0240) row544Sharded_vertex_0256) row544Sharded_vertex_0272) row544Sharded_vertex_0288) row544Sharded_vertex_0304) row544Sharded_vertex_0320) row544Sharded_vertex_0336) row544Sharded_vertex_0352) row544Sharded_vertex_0368) row544Sharded_vertex_0384) row544Sharded_vertex_0400) row544Sharded_vertex_0416) row544Sharded_vertex_0432) row544Sharded_vertex_0448) row544Sharded_vertex_0464) row544Sharded_vertex_0480) row544Sharded_vertex_0496) row544Sharded_vertex_0512) row544Sharded_vertex_0528) row544Sharded_vertex_0544) row544Sharded_vertex_0560) row544Sharded_vertex_0576) row544Sharded_vertex_0592) row544Sharded_vertex_0608) row544Sharded_vertex_0624) row544Sharded_vertex_0640) row544Sharded_vertex_0656) row544Sharded_vertex_0672) row544Sharded_vertex_0688) row544Sharded_vertex_0704) row544Sharded_vertex_0720)
+  · exact (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (by trivial) row544Sharded_edge_0000) row544Sharded_edge_0048) row544Sharded_edge_0096) row544Sharded_edge_0144) row544Sharded_edge_0192) row544Sharded_edge_0240) row544Sharded_edge_0288) row544Sharded_edge_0336) row544Sharded_edge_0384) row544Sharded_edge_0432) row544Sharded_edge_0480) row544Sharded_edge_0528) row544Sharded_edge_0576) row544Sharded_edge_0624) row544Sharded_edge_0672)
+  · exact (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (by trivial) row544Sharded_cell_0000) row544Sharded_cell_0016) row544Sharded_cell_0032) row544Sharded_cell_0048) row544Sharded_cell_0064) row544Sharded_cell_0080) row544Sharded_cell_0096) row544Sharded_cell_0112) row544Sharded_cell_0128) row544Sharded_cell_0144) row544Sharded_cell_0160) row544Sharded_cell_0176)
+end Favard.DualRows

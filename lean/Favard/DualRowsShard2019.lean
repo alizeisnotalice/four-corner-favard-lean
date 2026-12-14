@@ -1,0 +1,81 @@
+import Favard.DualRowsShard2019Positive000
+import Favard.DualRowsShard2019Positive001
+import Favard.DualRowsShard2019Positive002
+import Favard.DualRowsShard2019Positive003
+import Favard.DualRowsShard2019Positive004
+import Favard.DualRowsShard2019Positive005
+import Favard.DualRowsShard2019Positive006
+import Favard.DualRowsShard2019Positive007
+import Favard.DualRowsShard2019Positive008
+import Favard.DualRowsShard2019Positive009
+import Favard.DualRowsShard2019Positive010
+import Favard.DualRowsShard2019Positive011
+import Favard.DualRowsShard2019Vertex000
+import Favard.DualRowsShard2019Vertex001
+import Favard.DualRowsShard2019Vertex002
+import Favard.DualRowsShard2019Vertex003
+import Favard.DualRowsShard2019Vertex004
+import Favard.DualRowsShard2019Vertex005
+import Favard.DualRowsShard2019Vertex006
+import Favard.DualRowsShard2019Vertex007
+import Favard.DualRowsShard2019Vertex008
+import Favard.DualRowsShard2019Vertex009
+import Favard.DualRowsShard2019Vertex010
+import Favard.DualRowsShard2019Vertex011
+import Favard.DualRowsShard2019Vertex012
+import Favard.DualRowsShard2019Vertex013
+import Favard.DualRowsShard2019Vertex014
+import Favard.DualRowsShard2019Vertex015
+import Favard.DualRowsShard2019Vertex016
+import Favard.DualRowsShard2019Vertex017
+import Favard.DualRowsShard2019Vertex018
+import Favard.DualRowsShard2019Vertex019
+import Favard.DualRowsShard2019Vertex020
+import Favard.DualRowsShard2019Vertex021
+import Favard.DualRowsShard2019Vertex022
+import Favard.DualRowsShard2019Vertex023
+import Favard.DualRowsShard2019Vertex024
+import Favard.DualRowsShard2019Vertex025
+import Favard.DualRowsShard2019Vertex026
+import Favard.DualRowsShard2019Vertex027
+import Favard.DualRowsShard2019Vertex028
+import Favard.DualRowsShard2019Vertex029
+import Favard.DualRowsShard2019Vertex030
+import Favard.DualRowsShard2019Vertex031
+import Favard.DualRowsShard2019Vertex032
+import Favard.DualRowsShard2019Vertex033
+import Favard.DualRowsShard2019Vertex034
+import Favard.DualRowsShard2019Vertex035
+import Favard.DualRowsShard2019Vertex036
+import Favard.DualRowsShard2019Edge000
+import Favard.DualRowsShard2019Edge001
+import Favard.DualRowsShard2019Edge002
+import Favard.DualRowsShard2019Edge003
+import Favard.DualRowsShard2019Edge004
+import Favard.DualRowsShard2019Edge005
+import Favard.DualRowsShard2019Edge006
+import Favard.DualRowsShard2019Edge007
+import Favard.DualRowsShard2019Edge008
+import Favard.DualRowsShard2019Edge009
+import Favard.DualRowsShard2019Edge010
+import Favard.DualRowsShard2019Edge011
+import Favard.DualRowsShard2019Cell000
+import Favard.DualRowsShard2019Cell001
+import Favard.DualRowsShard2019Cell002
+import Favard.DualRowsShard2019Cell003
+import Favard.DualRowsShard2019Cell004
+import Favard.DualRowsShard2019Cell005
+import Favard.DualRowsShard2019Cell006
+import Favard.DualRowsShard2019Cell007
+import Favard.DualRowsShard2019Cell008
+
+namespace Favard.DualRows
+set_option maxRecDepth 100000
+theorem row2019Sharded_checked : Checked row2019Sharded := by
+  refine checked_packed_vertices_affine_split row2019Sharded row2019Vertices (by decide +kernel)
+    (by decide +kernel) (by decide +kernel) ?_ ?_ ?_ ?_
+  · exact (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (joinBlockShard (by trivial) row2019Sharded_positive_0000) row2019Sharded_positive_0096) row2019Sharded_positive_0192) row2019Sharded_positive_0288) row2019Sharded_positive_0384) row2019Sharded_positive_0480) row2019Sharded_positive_0576) row2019Sharded_positive_0672) row2019Sharded_positive_0768) row2019Sharded_positive_0864) row2019Sharded_positive_0960) row2019Sharded_positive_1056)
+  · exact (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (by trivial) row2019Sharded_vertex_0000) row2019Sharded_vertex_0016) row2019Sharded_vertex_0032) row2019Sharded_vertex_0048) row2019Sharded_vertex_0064) row2019Sharded_vertex_0080) row2019Sharded_vertex_0096) row2019Sharded_vertex_0112) row2019Sharded_vertex_0128) row2019Sharded_vertex_0144) row2019Sharded_vertex_0160) row2019Sharded_vertex_0176) row2019Sharded_vertex_0192) row2019Sharded_vertex_0208) row2019Sharded_vertex_0224) row2019Sharded_vertex_0240) row2019Sharded_vertex_0256) row2019Sharded_vertex_0272) row2019Sharded_vertex_0288) row2019Sharded_vertex_0304) row2019Sharded_vertex_0320) row2019Sharded_vertex_0336) row2019Sharded_vertex_0352) row2019Sharded_vertex_0368) row2019Sharded_vertex_0384) row2019Sharded_vertex_0400) row2019Sharded_vertex_0416) row2019Sharded_vertex_0432) row2019Sharded_vertex_0448) row2019Sharded_vertex_0464) row2019Sharded_vertex_0480) row2019Sharded_vertex_0496) row2019Sharded_vertex_0512) row2019Sharded_vertex_0528) row2019Sharded_vertex_0544) row2019Sharded_vertex_0560) row2019Sharded_vertex_0576)
+  · exact (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (by trivial) row2019Sharded_edge_0000) row2019Sharded_edge_0048) row2019Sharded_edge_0096) row2019Sharded_edge_0144) row2019Sharded_edge_0192) row2019Sharded_edge_0240) row2019Sharded_edge_0288) row2019Sharded_edge_0336) row2019Sharded_edge_0384) row2019Sharded_edge_0432) row2019Sharded_edge_0480) row2019Sharded_edge_0528)
+  · exact (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (joinPacketShard (by trivial) row2019Sharded_cell_0000) row2019Sharded_cell_0016) row2019Sharded_cell_0032) row2019Sharded_cell_0048) row2019Sharded_cell_0064) row2019Sharded_cell_0080) row2019Sharded_cell_0096) row2019Sharded_cell_0112) row2019Sharded_cell_0128)
+end Favard.DualRows

@@ -1,0 +1,8 @@
+import Favard.BalancedFlatRunData
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+namespace Favard.BalancedRows.FlatRunMesh8388608From4To8Lower
+open RunChecks
+noncomputable def part11 : RunProfile :=
+  RunProfile.ofPacked 0x7fffff0000800000007ffffc0001000000007ffff30001800000007ffff00002000000007fffcf0002800000007fffcc0003000000007fffc30003800000007fffc00004000000007fff3f 0 9 4
+end Favard.BalancedRows.FlatRunMesh8388608From4To8Lower

@@ -32,20 +32,44 @@ $$
 * [Statement in the notation of the paper](verification/Paper.lean) identifies the projection and coefficient used above with the definitions in Lean.
 * [Verification guide](verification/README.md) distinguishes the recorded Lean checks from a full clean build and fresh replay, which remain unverified.
 
-## Build the Lean files
+## Reproduce the Lean checks
 
-Install [Lean with elan](https://lean-lang.org/install/). From the repository root run
+[Paper, version 2](https://hexagonmath.org/2612.01998v2) ·
+[Pinned Lean sources: 8d365db](https://github.com/alizeisnotalice/four-corner-favard-lean/tree/8d365dbafa154e08b92c37f61758d6128f1f98c9)
+
+Install Git, Python 3.10+ and [Lean with elan](https://lean-lang.org/install/).
+Paste this block into a POSIX shell from a directory without a
+`favard-lean-replay` checkout. It checks the exact public revision even
+if the default branch has moved.
 
 ```sh
-cd lean
-export LEAN_NUM_THREADS=1
-lake exe cache get
-sh scripts/check_results.sh
-lake env lean -j1 -DElab.async=false ../verification/Paper.lean
-lake env lean -j1 -DElab.async=false ../verification/Axioms.lean
+(
+  set -eu
+  unset LEAN_PATH LEAN_SRC_PATH
+  export LEAN_NUM_THREADS=1
+  rev=8d365dbafa154e08b92c37f61758d6128f1f98c9
+  git clone --depth 1 https://github.com/alizeisnotalice/four-corner-favard-lean.git favard-lean-replay
+  cd favard-lean-replay
+  git cat-file -e "$rev^{commit}" || git fetch --depth 1 origin "$rev"
+  git checkout --detach "$rev"
+  python3 -B verification/check.py .
+  cd lean
+  lake exe cache get
+  sh scripts/check_results.sh
+  lake env lean -j1 -DElab.async=false ../verification/Paper.lean
+  lake env lean -j1 -DElab.async=false ../verification/Axioms.lean
+)
 ```
 
-The project pins [Lean 4.36.0](lean/lean-toolchain) and [Mathlib](lean/lake-manifest.json). Keep the sibling directory `computation` in place. The full import tree includes 31,475 local Lean files and the build can take many hours. For a quick arithmetic and source check without building Lean, run `python3 -B verification/check.py .` **from the repository root**.
+The block checks the source hashes and coefficient arithmetic, builds
+the main theorem from the project's sources using the pinned Mathlib
+dependency cache, compares an independently transcribed statement, and
+prints the theorem's transitive axioms. No separately supplied Favard
+object files are used. This command targets the theorem summarized
+above; it is not a check of the paper's separate directional-limit
+statement. See the [verification guide](verification/README.md) for the
+recorded checks and the additional whole-package kernel replay. A full
+clean replay has not yet been confirmed. The build may take many hours.
 
 ## Authors and citation
 
